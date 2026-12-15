@@ -395,6 +395,21 @@ def test_sina_fallback_still_rejects_missing_independently_expected_code():
         provider.get_quotes()
 
 
+def test_sina_fallback_tolerates_tiny_isolated_universe_gap():
+    snapshot_codes = [f"600{suffix:03d}" for suffix in range(1_000)]
+
+    quotes = AkShareUniverseProvider(
+        fetcher=lambda: (_ for _ in ()).throw(OSError("eastmoney disconnected")),
+        fallback_fetcher=lambda: [
+            _row(f"sh{code}", code) for code in snapshot_codes
+        ],
+        expected_codes_fetcher=lambda: _expected_codes(*snapshot_codes, "000001"),
+    ).get_quotes()
+
+    assert len(quotes) == len(snapshot_codes)
+    assert "000001" not in {quote.code for quote in quotes}
+
+
 def test_universe_request_reports_both_unavailable_attempts():
     calls = []
 

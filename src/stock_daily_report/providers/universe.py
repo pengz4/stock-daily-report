@@ -29,6 +29,7 @@ _MISSING_QUOTE_VALUES = frozenset({"", "-", "--"})
 _PROVIDER_SCHEMA_ERRORS = (KeyError, TypeError, ValueError, ZeroDivisionError)
 _DEFAULT_MINIMUM_UNIVERSE_SIZE = 4_000
 _MISSING_CODE_DETAIL_LIMIT = 10
+_MAX_FALLBACK_MISSING_RATIO = 0.001
 _PRIMARY_ENDPOINT = "stock_zh_a_spot_em"
 _FALLBACK_ENDPOINT = "stock_zh_a_spot"
 _EXPECTED_CODES_PRIMARY_ENDPOINT = "stock_info_a_code_name"
@@ -351,12 +352,26 @@ class AkShareUniverseProvider:
                 )
                 remaining = len(missing_codes) - _MISSING_CODE_DETAIL_LIMIT
                 suffix = f" (+{remaining} more)" if remaining > 0 else ""
-                raise ProviderDataError(
-                    self.name,
-                    "provider_snapshot_incomplete",
+                detail = (
                     f"AkShare universe response received {len(seen_codes)} "
                     f"supported codes; expected {len(expected_codes)}; "
-                    f"missing {len(missing_codes)}: {examples}{suffix}",
+                    f"missing {len(missing_codes)}: {examples}{suffix}"
+                )
+                missing_ratio = len(missing_codes) / len(expected_codes)
+                if (
+                    endpoint != _FALLBACK_ENDPOINT
+                    or missing_ratio > _MAX_FALLBACK_MISSING_RATIO
+                ):
+                    raise ProviderDataError(
+                        self.name,
+                        "provider_snapshot_incomplete",
+                        detail,
+                    )
+                _LOGGER.warning(
+                    "AkShare %s omitted at most 0.1%% of expected codes; "
+                    "continuing with available quotes: %s",
+                    endpoint,
+                    detail,
                 )
         return quotes
 
