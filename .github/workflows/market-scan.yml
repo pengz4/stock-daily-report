@@ -38,6 +38,13 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Restore watchlist scan history
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: reports-history
+          path: .report-history
+          fetch-depth: 1
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -75,6 +82,10 @@ jobs:
       - name: Generate watchlist scan
         run: |
           report_date="${{ steps.report-date.outputs.report_date }}"
+          if [ -d ".report-history/watchlist-scans/$report_date" ]; then
+            mkdir -p watchlist-scans
+            cp -a ".report-history/watchlist-scans/$report_date" watchlist-scans/
+          fi
           python -m stock_daily_report.cli market-scan \
             --date "$report_date" \
             --settings config/market_scan.yaml \
@@ -196,29 +207,58 @@ jobs:
           if [ "$REFRESH_MARKET_STATE" = "true" ]; then
             refresh_args+=(--refresh-market-state)
           fi
-          python -m stock_daily_report.cli market-scan \
+          status=0
+          timeout --kill-after=10s 100m python -u -m stock_daily_report.cli market-scan \
             --date "$report_date" \
             --settings config/market_scan.yaml \
             --data-settings config/settings.yaml \
             --output-root . \
-            --resumable "${refresh_args[@]}"
+            --resumable "${refresh_args[@]}" || status=$?
+          if [ "$status" -eq 124 ] || [ "$status" -eq 137 ]; then
+            if [ -f "market-scans/$report_date/progress.json" ]; then
+              echo "::warning::Scan exceeded its execution budget; saving the last checkpoint."
+            else
+              echo "::error::Scan exceeded its execution budget before writing a checkpoint."
+              exit "$status"
+            fi
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
       - name: Summarize index availability
         run: |
           python - "${{ steps.report-date.outputs.report_date }}" <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
           import sys
           from pathlib import Path
+
+          from stock_daily_report.market_scan.report import load_scan_artifact
+          from stock_daily_report.market_scan.session import scan_session_issue
+
           path = Path("market-scans") / sys.argv[1] / "scan.json"
           if not path.exists():
-              print("Scan incomplete; checkpoint will be persisted for resumption.")
+              if path.with_name("progress.json").exists():
+                  print("Scan incomplete; checkpoint will be persisted for resumption.")
+              else:
+                  print("Scan incomplete; no checkpoint or rankings available.")
               sys.exit(0)
-          state = json.loads(path.read_text())["market_state"]
+          scan = load_scan_artifact(path)
+          if issue := scan_session_issue(scan):
+              print(f"No valid closing rankings: {issue}.")
+              sys.exit(0)
+          if any(item.status == "not_processed" for item in scan.statuses):
+              print("Scan incomplete; no closing rankings published.")
+          elif not scan.rankings.trend or not scan.rankings.balanced:
+              print(f"No usable rankings; scan coverage: {scan.coverage:.1%}.")
+          else:
+              print(f"Closing rankings available for {scan.report_date}.")
+          state = scan.market_state
+          if state is None:
+              sys.exit(0)
           print("## Market indices")
           print("| Index | Status | Provider | Latest date | Error |")
           print("|---|---|---|---|---|")
-          for item in state["indices"]:
-              print(f'| {item["name"]} | {item["status"]} | {item["provider"]} | '
-                    f'{item["latest_trade_date"]} | {item["error_code"] or ""} |')
+          for item in state.indices:
+              print(f"| {item.name} | {item.status} | {item.provider} | "
+                    f"{item.latest_trade_date} | {item.error_code or ''} |")
           PY
       - name: Persist market scan history
         env:

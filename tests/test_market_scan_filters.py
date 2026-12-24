@@ -224,8 +224,7 @@ def test_valid_history_passes_with_empty_reasons():
     assert result == EligibilityResult(True, ())
 
 
-def test_history_filter_accepts_one_completed_trading_day_lag():
-    # Friday's bar is the latest completed session when reporting Monday.
+def test_close_scan_rejects_previous_session_bar():
     latest_trade_date = date(2026, 9, 11)
     report_date = date(2026, 9, 14)
     bars = [
@@ -241,7 +240,7 @@ def test_history_filter_accepts_one_completed_trading_day_lag():
         settings=_settings(),
     )
 
-    assert result == EligibilityResult(True, ())
+    assert result == EligibilityResult(False, ("scan_history_date_mismatch",))
 
 
 @pytest.mark.parametrize(
@@ -324,7 +323,7 @@ def test_history_filter_surfaces_other_data_quality_rejections():
 
 
 @pytest.mark.parametrize("report_date", [date(2026, 9, 12), date(2026, 9, 13)])
-def test_history_filter_accepts_friday_latest_bar_for_weekend_report(report_date):
+def test_history_filter_does_not_relabel_friday_bar_for_weekend(report_date):
     bars = [
         _bar(date(2026, 9, 9)),
         _bar(date(2026, 9, 10)),
@@ -338,4 +337,4 @@ def test_history_filter_accepts_friday_latest_bar_for_weekend_report(report_date
         settings=_settings(),
     )
 
-    assert result == EligibilityResult(True, ())
+    assert result == EligibilityResult(False, ("scan_history_date_mismatch",))

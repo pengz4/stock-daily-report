@@ -112,6 +112,7 @@ MarketRankingsUnavailableReason = Literal[
     "scan_artifact_missing",
     "scan_artifact_invalid",
     "scan_date_mismatch",
+    "scan_not_same_session",
     "scan_incomplete",
     "scan_rankings_unavailable",
     "not_provided",

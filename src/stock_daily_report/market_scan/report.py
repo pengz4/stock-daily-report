@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import fcntl
+import hashlib
 import json
 import os
 from contextlib import contextmanager
@@ -16,6 +17,7 @@ from stock_daily_report.market_scan.identity import (
     resolve_market_state_identity,
 )
 from stock_daily_report.market_scan.models import MarketScanArtifact
+from stock_daily_report.market_scan.session import scan_session_issue
 from stock_daily_report.models import MarketStateSettings
 
 
@@ -50,6 +52,21 @@ def write_scan_artifact(
                 existing = load_scan_artifact(
                     path, market_state_settings=refresh_market_state,
                 )
+                if (
+                    replace_existing
+                    and existing.report_date == artifact.report_date
+                    and scan_session_issue(existing)
+                    and not scan_session_issue(artifact)
+                ):
+                    if not artifact.rankings.trend or not artifact.rankings.balanced:
+                        return path
+                    previous = path.read_text(encoding="utf-8")
+                    digest = hashlib.sha256(previous.encode()).hexdigest()
+                    archive = path.parent / "scan-archive"
+                    archive.mkdir(exist_ok=True)
+                    _atomic_write(archive / f"{digest}.json", previous)
+                    _atomic_write(path, _canonical_json(artifact))
+                    return path
                 if _identity_payload(existing) == _identity_payload(artifact):
                     if (
                         existing.market_state_identity is None

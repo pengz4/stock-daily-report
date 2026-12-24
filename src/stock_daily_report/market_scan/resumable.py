@@ -187,7 +187,9 @@ def _run_resumable_scan(
     completed = {
         code: result
         for code, result in completed.items()
-        if code in eligible_codes and result.status.status != "history_failed"
+        if code in eligible_codes
+        and result.status.status != "history_failed"
+        and "scan_history_date_mismatch" not in result.status.reason_codes
     }
 
     pending = [quote for quote in eligible if quote.code not in completed]

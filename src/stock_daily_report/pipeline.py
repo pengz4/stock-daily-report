@@ -37,6 +37,7 @@ from stock_daily_report.market_scan.report import (
     MarketScanArtifactError,
     load_scan_artifact,
 )
+from stock_daily_report.market_scan.session import scan_session_issue
 from stock_daily_report.models import (
     DailyBar,
     MarketStateSettings,
@@ -243,7 +244,7 @@ def _load_watchlist_scan_ranking(
         artifact = load_scan_artifact(scan_path)
     except MarketScanArtifactError:
         return None
-    if artifact.report_date != report_date:
+    if artifact.report_date != report_date or scan_session_issue(artifact):
         return None
     if any(status.status == "not_processed" for status in artifact.statuses):
         return None
@@ -2476,6 +2477,8 @@ def _load_market_rankings(
         return _unavailable_market_rankings("scan_artifact_invalid")
     if artifact.report_date != report_date:
         return _unavailable_market_rankings("scan_date_mismatch")
+    if scan_session_issue(artifact):
+        return _unavailable_market_rankings("scan_not_same_session", artifact)
     if any(status.status == "not_processed" for status in artifact.statuses):
         return _unavailable_market_rankings("scan_incomplete", artifact)
     if not artifact.rankings.trend or not artifact.rankings.balanced:
@@ -2501,7 +2504,7 @@ def _load_market_state(
         )
     except MarketScanArtifactError:
         return None
-    if artifact.report_date != report_date:
+    if artifact.report_date != report_date or scan_session_issue(artifact):
         return None
     return artifact.market_state
 
@@ -2521,7 +2524,7 @@ def _load_market_state_identity(
         )
     except MarketScanArtifactError:
         return None
-    if artifact.report_date != report_date:
+    if artifact.report_date != report_date or scan_session_issue(artifact):
         return None
     return artifact.market_state_identity
 

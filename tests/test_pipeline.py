@@ -601,6 +601,8 @@ def test_daily_workflow_refetches_changed_deep_set_even_when_market_changed(
         ("malformed", "scan_artifact_invalid"),
         ("schema_v1", "scan_artifact_invalid"),
         ("other_date", "scan_date_mismatch"),
+        ("pre_close", "scan_not_same_session"),
+        ("previous_bars", "scan_not_same_session"),
         ("incomplete", "scan_incomplete"),
         ("below_coverage", "scan_rankings_unavailable"),
     ],
@@ -626,6 +628,16 @@ def test_market_scan_invalid_or_missing_is_explicit_and_does_not_block_report(
             _market_scan_artifact(date(2026, 9, 3)).model_dump_json(),
             encoding="utf-8",
         )
+    elif artifact_kind == "pre_close":
+        artifact = _market_scan_artifact().model_copy(update={
+            "generated_at": datetime(2026, 9, 4, 6, tzinfo=UTC),
+        })
+        write_scan_artifact(tmp_path, artifact)
+    elif artifact_kind == "previous_bars":
+        artifact = _market_scan_artifact(date(2026, 9, 3)).model_copy(update={
+            "report_date": date(2026, 9, 4),
+        })
+        write_scan_artifact(tmp_path, artifact)
     elif artifact_kind == "incomplete":
         write_scan_artifact(tmp_path, _market_scan_artifact(incomplete=True))
     elif artifact_kind == "below_coverage":

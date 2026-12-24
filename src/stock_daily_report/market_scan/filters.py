@@ -100,6 +100,8 @@ def filter_history(
 
     if bars:
         latest_bar = max(bars, key=lambda bar: bar.trade_date)
+        if quality.analysis_allowed and latest_bar.trade_date != report_date:
+            _add_reason(reasons, "scan_history_date_mismatch")
         if latest_bar.volume <= 0 or latest_bar.amount <= 0:
             _add_reason(reasons, "suspended_latest_bar")
     if not quality.analysis_allowed:
