@@ -2,255 +2,265 @@
   "config_hash": "d3f1b8473dca1a69907186e064adb539c6a8d98367d532e7971b9494de364140",
   "consensus": [
     {
-      "balanced_rank": 4,
-      "balanced_score": 85.50658855273882,
-      "code": "002956",
-      "latest_trade_date": "2026-12-23",
-      "name": "西麦食品",
+      "balanced_rank": 2,
+      "balanced_score": 87.38810222242182,
+      "code": "601900",
+      "latest_trade_date": "2026-12-24",
+      "name": "南方传媒",
       "provider_name": "sina",
       "trend_rank": 1,
-      "trend_score": 85.05727038797082
+      "trend_score": 86.18110602946253
+    },
+    {
+      "balanced_rank": 4,
+      "balanced_score": 84.54237966820753,
+      "code": "002520",
+      "latest_trade_date": "2026-12-24",
+      "name": "日发精机",
+      "provider_name": "sina",
+      "trend_rank": 2,
+      "trend_score": 86.05113029720572
     },
     {
       "balanced_rank": 1,
-      "balanced_score": 87.04917992000847,
-      "code": "603713",
-      "latest_trade_date": "2026-12-23",
-      "name": "密尔克卫",
-      "provider_name": "sina",
-      "trend_rank": 2,
-      "trend_score": 84.46741293550588
-    },
-    {
-      "balanced_rank": 2,
-      "balanced_score": 85.66767758697196,
-      "code": "601900",
-      "latest_trade_date": "2026-12-23",
-      "name": "南方传媒",
+      "balanced_score": 89.45143925047797,
+      "code": "300124",
+      "latest_trade_date": "2026-12-24",
+      "name": "汇川技术",
       "provider_name": "sina",
       "trend_rank": 3,
-      "trend_score": 83.87257420400078
-    },
-    {
-      "balanced_rank": 7,
-      "balanced_score": 82.27229425026529,
-      "code": "002520",
-      "latest_trade_date": "2026-12-23",
-      "name": "日发精机",
-      "provider_name": "sina",
-      "trend_rank": 4,
-      "trend_score": 83.1076782204953
-    },
-    {
-      "balanced_rank": 8,
-      "balanced_score": 81.82304320924949,
-      "code": "002351",
-      "latest_trade_date": "2026-12-23",
-      "name": "漫步者",
-      "provider_name": "sina",
-      "trend_rank": 5,
-      "trend_score": 81.69674863513283
-    },
-    {
-      "balanced_rank": 5,
-      "balanced_score": 84.98933843206802,
-      "code": "601225",
-      "latest_trade_date": "2026-12-23",
-      "name": "陕西煤业",
-      "provider_name": "sina",
-      "trend_rank": 6,
-      "trend_score": 80.9853556636176
+      "trend_score": 85.98067716702538
     },
     {
       "balanced_rank": 3,
-      "balanced_score": 85.56141979731275,
+      "balanced_score": 84.96814358718443,
       "code": "600415",
-      "latest_trade_date": "2026-12-23",
+      "latest_trade_date": "2026-12-24",
       "name": "小商品城",
       "provider_name": "sina",
-      "trend_rank": 7,
-      "trend_score": 80.83527060491079
+      "trend_rank": 4,
+      "trend_score": 82.28363074892434
     },
     {
-      "balanced_rank": 6,
-      "balanced_score": 83.14957060696887,
-      "code": "600809",
-      "latest_trade_date": "2026-12-23",
-      "name": "山西汾酒",
+      "balanced_rank": 8,
+      "balanced_score": 80.1174302942598,
+      "code": "002351",
+      "latest_trade_date": "2026-12-24",
+      "name": "漫步者",
       "provider_name": "sina",
-      "trend_rank": 8,
-      "trend_score": 80.21342790471533
-    },
-    {
-      "balanced_rank": 14,
-      "balanced_score": 78.81212469013143,
-      "code": "688049",
-      "latest_trade_date": "2026-12-23",
-      "name": "炬芯科技",
-      "provider_name": "sina",
-      "trend_rank": 9,
-      "trend_score": 79.28993636544422
-    },
-    {
-      "balanced_rank": 29,
-      "balanced_score": 74.09110857823745,
-      "code": "603893",
-      "latest_trade_date": "2026-12-23",
-      "name": "瑞芯微",
-      "provider_name": "sina",
-      "trend_rank": 10,
-      "trend_score": 77.65131161622719
-    },
-    {
-      "balanced_rank": 25,
-      "balanced_score": 74.92446314730606,
-      "code": "002439",
-      "latest_trade_date": "2026-12-23",
-      "name": "启明星辰",
-      "provider_name": "sina",
-      "trend_rank": 11,
-      "trend_score": 77.13491255402816
-    },
-    {
-      "balanced_rank": 9,
-      "balanced_score": 81.33686838472352,
-      "code": "002027",
-      "latest_trade_date": "2026-12-23",
-      "name": "分众传媒",
-      "provider_name": "sina",
-      "trend_rank": 12,
-      "trend_score": 76.7407956988742
-    },
-    {
-      "balanced_rank": 10,
-      "balanced_score": 80.95740446991222,
-      "code": "600066",
-      "latest_trade_date": "2026-12-23",
-      "name": "宇通客车",
-      "provider_name": "sina",
-      "trend_rank": 13,
-      "trend_score": 76.21095482241019
-    },
-    {
-      "balanced_rank": 17,
-      "balanced_score": 77.50127240116505,
-      "code": "002248",
-      "latest_trade_date": "2026-12-23",
-      "name": "华东数控",
-      "provider_name": "sina",
-      "trend_rank": 14,
-      "trend_score": 74.87382468727867
-    },
-    {
-      "balanced_rank": 12,
-      "balanced_score": 79.85832531736467,
-      "code": "300124",
-      "latest_trade_date": "2026-12-23",
-      "name": "汇川技术",
-      "provider_name": "sina",
-      "trend_rank": 15,
-      "trend_score": 74.85432579282337
-    },
-    {
-      "balanced_rank": 18,
-      "balanced_score": 77.46050172763606,
-      "code": "600256",
-      "latest_trade_date": "2026-12-23",
-      "name": "广汇能源",
-      "provider_name": "sina",
-      "trend_rank": 16,
-      "trend_score": 73.99301715554495
-    },
-    {
-      "balanced_rank": 27,
-      "balanced_score": 74.50830049821505,
-      "code": "002045",
-      "latest_trade_date": "2026-12-23",
-      "name": "国光电器",
-      "provider_name": "sina",
-      "trend_rank": 17,
-      "trend_score": 73.83886699881003
+      "trend_rank": 5,
+      "trend_score": 80.41658509186338
     },
     {
       "balanced_rank": 11,
-      "balanced_score": 80.31571443644957,
-      "code": "002582",
-      "latest_trade_date": "2026-12-23",
-      "name": "好想你",
+      "balanced_score": 79.7144102308598,
+      "code": "603713",
+      "latest_trade_date": "2026-12-24",
+      "name": "密尔克卫",
       "provider_name": "sina",
-      "trend_rank": 18,
-      "trend_score": 73.69386255278656
+      "trend_rank": 6,
+      "trend_score": 80.34713488384234
+    },
+    {
+      "balanced_rank": 5,
+      "balanced_score": 83.3933145955469,
+      "code": "600066",
+      "latest_trade_date": "2026-12-24",
+      "name": "宇通客车",
+      "provider_name": "sina",
+      "trend_rank": 7,
+      "trend_score": 79.31456613360797
+    },
+    {
+      "balanced_rank": 27,
+      "balanced_score": 75.88656479794379,
+      "code": "603893",
+      "latest_trade_date": "2026-12-24",
+      "name": "瑞芯微",
+      "provider_name": "sina",
+      "trend_rank": 8,
+      "trend_score": 79.23177026994824
     },
     {
       "balanced_rank": 20,
-      "balanced_score": 75.9096608867042,
+      "balanced_score": 77.3626202552744,
+      "code": "300969",
+      "latest_trade_date": "2026-12-24",
+      "name": "恒帅股份",
+      "provider_name": "sina",
+      "trend_rank": 9,
+      "trend_score": 78.97528434228249
+    },
+    {
+      "balanced_rank": 28,
+      "balanced_score": 75.63473861870357,
+      "code": "688049",
+      "latest_trade_date": "2026-12-24",
+      "name": "炬芯科技",
+      "provider_name": "sina",
+      "trend_rank": 10,
+      "trend_score": 78.65506583398447
+    },
+    {
+      "balanced_rank": 9,
+      "balanced_score": 80.0313799114451,
       "code": "300815",
-      "latest_trade_date": "2026-12-23",
+      "latest_trade_date": "2026-12-24",
       "name": "玉禾田",
       "provider_name": "sina",
-      "trend_rank": 19,
-      "trend_score": 73.46617456538641
+      "trend_rank": 11,
+      "trend_score": 78.55183885252647
     },
     {
-      "balanced_rank": 22,
-      "balanced_score": 75.69066543634125,
+      "balanced_rank": 6,
+      "balanced_score": 82.44779009446486,
+      "code": "002027",
+      "latest_trade_date": "2026-12-24",
+      "name": "分众传媒",
+      "provider_name": "sina",
+      "trend_rank": 12,
+      "trend_score": 78.45558402236928
+    },
+    {
+      "balanced_rank": 14,
+      "balanced_score": 78.6817091212282,
+      "code": "002050",
+      "latest_trade_date": "2026-12-24",
+      "name": "三花智控",
+      "provider_name": "sina",
+      "trend_rank": 13,
+      "trend_score": 76.93654492648851
+    },
+    {
+      "balanced_rank": 10,
+      "balanced_score": 79.75796474647,
+      "code": "600809",
+      "latest_trade_date": "2026-12-24",
+      "name": "山西汾酒",
+      "provider_name": "sina",
+      "trend_rank": 14,
+      "trend_score": 76.71449205822415
+    },
+    {
+      "balanced_rank": 15,
+      "balanced_score": 78.58231916752887,
       "code": "002139",
-      "latest_trade_date": "2026-12-23",
+      "latest_trade_date": "2026-12-24",
       "name": "拓邦股份",
       "provider_name": "sina",
-      "trend_rank": 21,
-      "trend_score": 72.0003809108848
+      "trend_rank": 15,
+      "trend_score": 76.55487944501924
     },
     {
-      "balanced_rank": 13,
-      "balanced_score": 79.37565730987775,
-      "code": "002415",
-      "latest_trade_date": "2026-12-23",
-      "name": "海康威视",
+      "balanced_rank": 7,
+      "balanced_score": 80.6715410933957,
+      "code": "601360",
+      "latest_trade_date": "2026-12-24",
+      "name": "三六零",
       "provider_name": "sina",
-      "trend_rank": 22,
-      "trend_score": 71.7868351458529
+      "trend_rank": 16,
+      "trend_score": 76.50216314110446
+    },
+    {
+      "balanced_rank": 12,
+      "balanced_score": 79.60637483881187,
+      "code": "002956",
+      "latest_trade_date": "2026-12-24",
+      "name": "西麦食品",
+      "provider_name": "sina",
+      "trend_rank": 17,
+      "trend_score": 75.4781561586025
     },
     {
       "balanced_rank": 16,
-      "balanced_score": 78.16381314405054,
-      "code": "600519",
-      "latest_trade_date": "2026-12-23",
-      "name": "贵州茅台",
+      "balanced_score": 78.40599273994499,
+      "code": "300024",
+      "latest_trade_date": "2026-12-24",
+      "name": "机器人",
       "provider_name": "sina",
-      "trend_rank": 23,
-      "trend_score": 71.21479146147058
+      "trend_rank": 18,
+      "trend_score": 75.25541642659923
     },
     {
-      "balanced_rank": 23,
-      "balanced_score": 75.29012610529365,
-      "code": "000837",
-      "latest_trade_date": "2026-12-23",
-      "name": "秦川机床",
+      "balanced_rank": 29,
+      "balanced_score": 75.41635161328153,
+      "code": "002372",
+      "latest_trade_date": "2026-12-24",
+      "name": "伟星新材",
       "provider_name": "sina",
-      "trend_rank": 24,
-      "trend_score": 71.10088855268702
+      "trend_rank": 19,
+      "trend_score": 75.1879224711878
     },
     {
-      "balanced_rank": 24,
-      "balanced_score": 74.93754009720959,
+      "balanced_rank": 18,
+      "balanced_score": 77.47573714369983,
       "code": "300793",
-      "latest_trade_date": "2026-12-23",
+      "latest_trade_date": "2026-12-24",
       "name": "佳禾智能",
       "provider_name": "sina",
+      "trend_rank": 21,
+      "trend_score": 74.75900314345041
+    },
+    {
+      "balanced_rank": 17,
+      "balanced_score": 77.82266683500106,
+      "code": "002892",
+      "latest_trade_date": "2026-12-24",
+      "name": "科力尔",
+      "provider_name": "sina",
+      "trend_rank": 23,
+      "trend_score": 74.3576424370604
+    },
+    {
+      "balanced_rank": 26,
+      "balanced_score": 75.91930010536815,
+      "code": "002248",
+      "latest_trade_date": "2026-12-24",
+      "name": "华东数控",
+      "provider_name": "sina",
       "trend_rank": 25,
-      "trend_score": 71.06661693762076
+      "trend_score": 73.55882205253128
+    },
+    {
+      "balanced_rank": 13,
+      "balanced_score": 79.25195787280538,
+      "code": "002415",
+      "latest_trade_date": "2026-12-24",
+      "name": "海康威视",
+      "provider_name": "sina",
+      "trend_rank": 26,
+      "trend_score": 72.96547508895985
+    },
+    {
+      "balanced_rank": 30,
+      "balanced_score": 75.37732145471197,
+      "code": "600256",
+      "latest_trade_date": "2026-12-24",
+      "name": "广汇能源",
+      "provider_name": "sina",
+      "trend_rank": 27,
+      "trend_score": 71.93468236285108
+    },
+    {
+      "balanced_rank": 19,
+      "balanced_score": 77.46320440238057,
+      "code": "002582",
+      "latest_trade_date": "2026-12-24",
+      "name": "好想你",
+      "provider_name": "sina",
+      "trend_rank": 28,
+      "trend_score": 71.42829188557742
     }
   ],
   "coverage": 1.0,
-  "eligible_count": 433,
+  "eligible_count": 420,
   "exclusion_counts": {
-    "insufficient_latest_amount": 78,
+    "insufficient_latest_amount": 92,
     "special_treatment_name": 4
   },
   "failure_counts": {},
-  "generated_at": "2026-12-23T16:59:48.628220Z",
-  "input_hash": "c926dddc3956995d0b0783306c8d81652f0bbe571c2f9e7a3d7c863172f02866",
+  "generated_at": "2026-12-24T15:45:34.331867Z",
+  "input_hash": "18d4c3edde77cd06405d356742da528428a95c14efd331241682bc6e6b94dfc8",
   "market_state": null,
   "market_state_identity": null,
   "provider_names": [
@@ -262,18 +272,17 @@
   "rankings": {
     "balanced": [
       {
-        "code": "603713",
+        "code": "300124",
         "components": {
-          "momentum": 79.12792321977354,
-          "risk": 79.16633813731656,
+          "momentum": 84.26582385701883,
+          "risk": 91.9186977976097,
           "structure": 100.0,
-          "trend": 89.7583840025725,
-          "volume": 82.80752903123026
+          "trend": 84.65726947150665,
+          "volume": 89.42192645320506
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
-          "ma60_above_ma120",
           "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
@@ -289,22 +298,22 @@
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "密尔克卫",
+        "latest_trade_date": "2026-12-24",
+        "name": "汇川技术",
         "profile": "balanced",
         "provider_name": "sina",
         "rank": 1,
         "risk_codes": [],
-        "score": 87.04917992000847
+        "score": 89.45143925047797
       },
       {
         "code": "601900",
         "components": {
-          "momentum": 80.95107428967883,
+          "momentum": 86.83214618979753,
           "risk": 97.80421623878104,
           "structure": 100.0,
           "trend": 100.0,
-          "volume": 32.04553528812689
+          "volume": 35.67360365763443
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -324,22 +333,22 @@
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "南方传媒",
         "profile": "balanced",
         "provider_name": "sina",
         "rank": 2,
         "risk_codes": [],
-        "score": 85.66767758697196
+        "score": 87.38810222242182
       },
       {
         "code": "600415",
         "components": {
-          "momentum": 67.71208002380143,
-          "risk": 99.31379955185982,
+          "momentum": 81.93428733479837,
+          "risk": 100.0,
           "structure": 100.0,
-          "trend": 89.78888521873925,
-          "volume": 67.90178862767812
+          "trend": 94.14705618840053,
+          "volume": 35.58112842469726
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -348,157 +357,159 @@
           "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "小商品城",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 3,
+        "risk_codes": [],
+        "score": 84.96814358718443
+      },
+      {
+        "code": "002520",
+        "components": {
+          "momentum": 90.07555555555555,
+          "risk": 49.6759143988299,
+          "structure": 100.0,
+          "trend": 99.89993862256085,
+          "volume": 60.70599873669117
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "日发精机",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 4,
+        "risk_codes": [
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 84.54237966820753
+      },
+      {
+        "code": "600066",
+        "components": {
+          "momentum": 72.01771161535419,
+          "risk": 99.63015793194195,
+          "structure": 100.0,
+          "trend": 91.33992182081838,
+          "volume": 44.28848024292836
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "宇通客车",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 5,
+        "risk_codes": [],
+        "score": 83.3933145955469
+      },
+      {
+        "code": "002027",
+        "components": {
+          "momentum": 68.86368845951714,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 94.14283387968467,
+          "volume": 36.214681591040204
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "分众传媒",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 6,
+        "risk_codes": [],
+        "score": 82.44779009446486
+      },
+      {
+        "code": "601360",
+        "components": {
+          "momentum": 73.1223083548665,
+          "risk": 56.04118799191269,
+          "structure": 100.0,
+          "trend": 75.46967074545165,
+          "volume": 100.0
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
           "positive_macd_histogram",
           "trailing_volume_observed",
           "volume_above_20_day_average",
           "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "小商品城",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 3,
-        "risk_codes": [],
-        "score": 85.56141979731275
-      },
-      {
-        "code": "002956",
-        "components": {
-          "momentum": 87.93043043043042,
-          "risk": 84.84722415622113,
-          "structure": 100.0,
-          "trend": 100.0,
-          "volume": 34.62279228813047
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "西麦食品",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 4,
-        "risk_codes": [],
-        "score": 85.50658855273882
-      },
-      {
-        "code": "601225",
-        "components": {
-          "momentum": 68.81531562504284,
-          "risk": 99.74598347347334,
-          "structure": 100.0,
-          "trend": 94.01189895145971,
-          "volume": 53.73872067067028
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "陕西煤业",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 5,
-        "risk_codes": [],
-        "score": 84.98933843206802
-      },
-      {
-        "code": "600809",
-        "components": {
-          "momentum": 77.92460169859277,
-          "risk": 85.32205744225625,
-          "structure": 100.0,
-          "trend": 90.25,
-          "volume": 51.27561100607916
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "山西汾酒",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 6,
-        "risk_codes": [],
-        "score": 83.14957060696887
-      },
-      {
-        "code": "002520",
-        "components": {
-          "momentum": 84.35910832462557,
-          "risk": 50.33189268039219,
-          "structure": 100.0,
-          "trend": 99.44045181191373,
-          "volume": 53.45702093138151
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "日发精机",
+        "latest_trade_date": "2026-12-24",
+        "name": "三六零",
         "profile": "balanced",
         "provider_name": "sina",
         "rank": 7,
@@ -506,16 +517,16 @@
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 82.27229425026529
+        "score": 80.6715410933957
       },
       {
         "code": "002351",
         "components": {
-          "momentum": 67.35842256951877,
-          "risk": 88.52239509307483,
+          "momentum": 70.835449217876,
+          "risk": 88.850788273785,
           "structure": 85.0,
-          "trend": 97.093219490568,
-          "volume": 59.633557228094105
+          "trend": 97.72099526336821,
+          "volume": 42.04282420404259
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -534,412 +545,96 @@
           "confirmed_stroke_structure",
           "confirmed_central_structure"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "漫步者",
         "profile": "balanced",
         "provider_name": "sina",
         "rank": 8,
         "risk_codes": [],
-        "score": 81.82304320924949
-      },
-      {
-        "code": "002027",
-        "components": {
-          "momentum": 66.10129960611347,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 91.95864902359551,
-          "volume": 36.8600917094811
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "分众传媒",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 9,
-        "risk_codes": [],
-        "score": 81.33686838472352
-      },
-      {
-        "code": "600066",
-        "components": {
-          "momentum": 67.15818977412641,
-          "risk": 99.48538888811952,
-          "structure": 100.0,
-          "trend": 90.0800054632754,
-          "volume": 37.19304361924257
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "宇通客车",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 10,
-        "risk_codes": [],
-        "score": 80.95740446991222
-      },
-      {
-        "code": "002582",
-        "components": {
-          "momentum": 64.659499120634,
-          "risk": 86.19161515173883,
-          "structure": 100.0,
-          "trend": 74.81185974573687,
-          "volume": 80.0767627722726
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "好想你",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 11,
-        "risk_codes": [],
-        "score": 80.31571443644957
-      },
-      {
-        "code": "300124",
-        "components": {
-          "momentum": 70.65362788280345,
-          "risk": 93.22880201228415,
-          "structure": 100.0,
-          "trend": 83.94718525195042,
-          "volume": 43.72749242250826
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "汇川技术",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 12,
-        "risk_codes": [],
-        "score": 79.85832531736467
-      },
-      {
-        "code": "002415",
-        "components": {
-          "momentum": 60.44424686305715,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 75.77835433112958,
-          "volume": 63.68867758618302
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "海康威视",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 13,
-        "risk_codes": [],
-        "score": 79.37565730987775
-      },
-      {
-        "code": "688049",
-        "components": {
-          "momentum": 77.96526851440146,
-          "risk": 41.639552781358915,
-          "structure": 100.0,
-          "trend": 98.42174975293726,
-          "volume": 49.64408762777414
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "炬芯科技",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 14,
-        "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
-        ],
-        "score": 78.81212469013143
-      },
-      {
-        "code": "000157",
-        "components": {
-          "momentum": 55.51424734057867,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 71.42010073829476,
-          "volume": 71.93619272482425
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "中联重科",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 15,
-        "risk_codes": [],
-        "score": 78.31930859832781
-      },
-      {
-        "code": "600519",
-        "components": {
-          "momentum": 51.50612568798776,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 86.00243832414183,
-          "volume": 47.07904339473623
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "贵州茅台",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 16,
-        "risk_codes": [],
-        "score": 78.16381314405054
-      },
-      {
-        "code": "002248",
-        "components": {
-          "momentum": 75.20833333333334,
-          "risk": 47.1977638015374,
-          "structure": 100.0,
-          "trend": 81.41071428571433,
-          "volume": 73.04484585702315
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "华东数控",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 17,
-        "risk_codes": [
-          "high_realized_volatility"
-        ],
-        "score": 77.50127240116505
-      },
-      {
-        "code": "600256",
-        "components": {
-          "momentum": 45.0,
-          "risk": 55.60381836772132,
-          "structure": 100.0,
-          "trend": 98.75137564196636,
-          "volume": 69.96344186591966
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "momentum_capped_for_overheating",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "广汇能源",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 18,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "price_extended_above_ma20"
-        ],
-        "score": 77.46050172763606
-      },
-      {
-        "code": "600754",
-        "components": {
-          "momentum": 46.894964345022956,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 88.17723654413612,
-          "volume": 35.21873161157563
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "锦江酒店",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 19,
-        "risk_codes": [],
-        "score": 76.11497357398177
+        "score": 80.1174302942598
       },
       {
         "code": "300815",
         "components": {
-          "momentum": 66.92785874873641,
-          "risk": 65.18653411735913,
+          "momentum": 78.73373373373374,
+          "risk": 65.3873735298572,
           "structure": 100.0,
-          "trend": 94.15369673117684,
+          "trend": 92.77636162800574,
+          "volume": 44.29079097878697
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "玉禾田",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 9,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 80.0313799114451
+      },
+      {
+        "code": "600809",
+        "components": {
+          "momentum": 76.88009336346494,
+          "risk": 85.37964049184676,
+          "structure": 100.0,
+          "trend": 90.25,
           "volume": 30.0
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
           "ma60_above_ma120",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "山西汾酒",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 10,
+        "risk_codes": [],
+        "score": 79.75796474647
+      },
+      {
+        "code": "603713",
+        "components": {
+          "momentum": 78.03349926889777,
+          "risk": 79.00158354354454,
+          "structure": 85.0,
+          "trend": 91.86302602179995,
+          "volume": 51.323766926723884
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
           "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
@@ -948,29 +643,27 @@
           "positive_macd_histogram",
           "trailing_volume_observed",
           "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
+          "confirmed_central_structure"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "玉禾田",
+        "latest_trade_date": "2026-12-24",
+        "name": "密尔克卫",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 20,
-        "risk_codes": [
-          "high_realized_volatility"
-        ],
-        "score": 75.9096608867042
+        "rank": 11,
+        "risk_codes": [],
+        "score": 79.7144102308598
       },
       {
-        "code": "000858",
+        "code": "002956",
         "components": {
-          "momentum": 40.32708590862509,
-          "risk": 100.0,
+          "momentum": 66.68710306231526,
+          "risk": 84.93004445039604,
           "structure": 100.0,
-          "trend": 78.85200222437922,
-          "volume": 60.8067117713249
+          "trend": 89.66382157385938,
+          "volume": 44.20200724421065
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -988,26 +681,95 @@
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "五 粮 液",
+        "latest_trade_date": "2026-12-24",
+        "name": "西麦食品",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 21,
+        "rank": 12,
         "risk_codes": [],
-        "score": 75.84202461473751
+        "score": 79.60637483881187
+      },
+      {
+        "code": "002415",
+        "components": {
+          "momentum": 68.8824265518615,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 78.83516373978877,
+          "volume": 45.49948960330967
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "海康威视",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 13,
+        "risk_codes": [],
+        "score": 79.25195787280538
+      },
+      {
+        "code": "002050",
+        "components": {
+          "momentum": 73.14639283833597,
+          "risk": 67.28928309790138,
+          "structure": 85.0,
+          "trend": 75.3644045088119,
+          "volume": 95.66477824154818
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "三花智控",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 14,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 78.6817091212282
       },
       {
         "code": "002139",
         "components": {
           "momentum": 45.0,
-          "risk": 32.28493794901662,
+          "risk": 30.548794450192446,
           "structure": 100.0,
-          "trend": 89.49308247996251,
+          "trend": 100.0,
           "volume": 100.0
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
+          "ma60_above_ma120",
           "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
@@ -1023,26 +785,26 @@
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "拓邦股份",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 22,
+        "rank": 15,
         "risk_codes": [
           "overheated_short_term_momentum",
           "high_realized_volatility",
           "price_extended_above_ma20"
         ],
-        "score": 75.69066543634125
+        "score": 78.58231916752887
       },
       {
-        "code": "000837",
+        "code": "300024",
         "components": {
-          "momentum": 45.0,
-          "risk": 34.67440484202771,
-          "structure": 100.0,
-          "trend": 86.963217929965,
-          "volume": 100.0
+          "momentum": 65.11001887159291,
+          "risk": 83.41980584233207,
+          "structure": 85.0,
+          "trend": 76.72941394407702,
+          "volume": 85.68129270702325
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1053,69 +815,65 @@
           "positive_20_day_momentum",
           "positive_60_day_momentum",
           "positive_macd_histogram",
-          "momentum_capped_for_overheating",
           "trailing_volume_observed",
           "volume_above_20_day_average",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "机器人",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 16,
+        "risk_codes": [],
+        "score": 78.40599273994499
+      },
+      {
+        "code": "002892",
+        "components": {
+          "momentum": 76.09019563601785,
+          "risk": 63.660612733144696,
+          "structure": 100.0,
+          "trend": 80.7265778340987,
+          "volume": 58.91708298397445
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
           "volume_with_positive_price_change",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "秦川机床",
+        "latest_trade_date": "2026-12-24",
+        "name": "科力尔",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 23,
+        "rank": 17,
         "risk_codes": [
-          "overheated_short_term_momentum",
           "high_realized_volatility"
         ],
-        "score": 75.29012610529365
+        "score": 77.82266683500106
       },
       {
         "code": "300793",
         "components": {
-          "momentum": 56.0576127780499,
-          "risk": 64.18128276039222,
+          "momentum": 70.37588001224363,
+          "risk": 65.97804104241922,
           "structure": 100.0,
-          "trend": 91.54919800417196,
-          "volume": 44.227104841927925
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "confirmed_fractal_structure",
-          "confirmed_stroke_structure",
-          "confirmed_central_structure",
-          "confirmed_central_breakout_observation"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "佳禾智能",
-        "profile": "balanced",
-        "provider_name": "sina",
-        "rank": 24,
-        "risk_codes": [
-          "high_realized_volatility"
-        ],
-        "score": 74.93754009720959
-      },
-      {
-        "code": "002439",
-        "components": {
-          "momentum": 74.84267453294002,
-          "risk": 49.67271364772613,
-          "structure": 85.0,
-          "trend": 94.73211757209609,
-          "volume": 47.235906146202055
+          "trend": 90.29720033764787,
+          "volume": 42.76463255729242
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1131,31 +889,203 @@
           "volume_with_positive_price_change",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
-          "confirmed_central_structure"
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "启明星辰",
+        "latest_trade_date": "2026-12-24",
+        "name": "佳禾智能",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 25,
+        "rank": 18,
         "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
+          "high_realized_volatility"
         ],
-        "score": 74.92446314730606
+        "score": 77.47573714369983
       },
       {
-        "code": "002668",
+        "code": "002582",
         "components": {
-          "momentum": 55.7421705351542,
-          "risk": 95.18399428367275,
+          "momentum": 63.675803403002064,
+          "risk": 86.0608102785083,
           "structure": 100.0,
-          "trend": 76.15030401898272,
-          "volume": 42.99577280946713
+          "trend": 79.33698437881375,
+          "volume": 53.452179109065206
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "好想你",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 19,
+        "risk_codes": [],
+        "score": 77.46320440238057
+      },
+      {
+        "code": "300969",
+        "components": {
+          "momentum": 73.71457785568215,
+          "risk": 41.93156732891831,
+          "structure": 85.0,
+          "trend": 88.91856445257193,
+          "volume": 84.36266832685763
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "恒帅股份",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 20,
+        "risk_codes": [
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 77.3626202552744
+      },
+      {
+        "code": "600926",
+        "components": {
+          "momentum": 51.43441088860904,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 80.85898968229546,
+          "volume": 48.5565051755713
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "杭州银行",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 21,
+        "risk_codes": [],
+        "score": 76.82805485874614
+      },
+      {
+        "code": "002609",
+        "components": {
+          "momentum": 74.17917917917919,
+          "risk": 64.46090063868277,
+          "structure": 100.0,
+          "trend": 56.3835803432138,
+          "volume": 100.0
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "捷顺科技",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 22,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 76.4200450346024
+      },
+      {
+        "code": "601669",
+        "components": {
+          "momentum": 54.20219638242896,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 71.18420192293108,
+          "volume": 60.24876536964902
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "positive_20_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure",
+          "confirmed_central_breakout_observation"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "中国电建",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 23,
+        "risk_codes": [],
+        "score": 76.23301465881246
+      },
+      {
+        "code": "600519",
+        "components": {
+          "momentum": 50.660988841461304,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 86.61799298920997,
+          "volume": 33.22829291325644
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
@@ -1168,63 +1098,55 @@
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "TCL智家",
+        "latest_trade_date": "2026-12-24",
+        "name": "贵州茅台",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 26,
+        "rank": 24,
         "risk_codes": [],
-        "score": 74.72049037669665
+        "score": 76.10183960204371
       },
       {
-        "code": "002045",
+        "code": "601225",
         "components": {
-          "momentum": 45.0,
-          "risk": 3.388669988100336,
+          "momentum": 35.57284121913241,
+          "risk": 98.77515149741816,
           "structure": 100.0,
-          "trend": 100.0,
-          "volume": 100.0
+          "trend": 83.27929401389463,
+          "volume": 60.30097465447204
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
           "ma60_above_ma120",
-          "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "momentum_capped_for_overheating",
           "trailing_volume_observed",
-          "volume_above_20_day_average",
           "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "国光电器",
+        "latest_trade_date": "2026-12-24",
+        "name": "陕西煤业",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 27,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "high_realized_volatility",
-          "deep_trailing_drawdown",
-          "price_extended_above_ma20"
-        ],
-        "score": 74.50830049821505
+        "rank": 25,
+        "risk_codes": [],
+        "score": 75.9597753707784
       },
       {
-        "code": "002987",
+        "code": "002248",
         "components": {
-          "momentum": 45.0,
-          "risk": 39.118704630535824,
+          "momentum": 77.34334963894713,
+          "risk": 47.87623066104078,
           "structure": 100.0,
-          "trend": 81.18490110137111,
-          "volume": 100.0
+          "trend": 81.99332344213636,
+          "volume": 57.80799030521132
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1235,35 +1157,31 @@
           "positive_20_day_momentum",
           "positive_60_day_momentum",
           "positive_macd_histogram",
-          "momentum_capped_for_overheating",
           "trailing_volume_observed",
-          "volume_above_20_day_average",
           "volume_with_positive_price_change",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "京北方",
+        "latest_trade_date": "2026-12-24",
+        "name": "华东数控",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 28,
+        "rank": 26,
         "risk_codes": [
-          "overheated_short_term_momentum",
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
+          "high_realized_volatility"
         ],
-        "score": 74.2232760249917
+        "score": 75.91930010536815
       },
       {
         "code": "603893",
         "components": {
-          "momentum": 76.72380369350066,
-          "risk": 42.24354662720654,
+          "momentum": 77.62210463905456,
+          "risk": 44.091912044434295,
           "structure": 85.0,
-          "trend": 100.0,
-          "volume": 36.06543896970892
+          "trend": 98.58393740213805,
+          "volume": 47.82117228550881
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1281,60 +1199,134 @@
           "confirmed_stroke_structure",
           "confirmed_central_structure"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "瑞芯微",
         "profile": "balanced",
         "provider_name": "sina",
-        "rank": 29,
+        "rank": 27,
         "risk_codes": [
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 74.09110857823745
+        "score": 75.88656479794379
       },
       {
-        "code": "600887",
+        "code": "688049",
         "components": {
-          "momentum": 44.067484056147876,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 82.93964152805113,
-          "volume": 35.52166820033895
+          "momentum": 76.18508879732043,
+          "risk": 42.114968221968255,
+          "structure": 85.0,
+          "trend": 96.71711164431514,
+          "volume": 53.76894755099798
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
           "ma60_above_ma120",
+          "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
+          "confirmed_central_structure"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "炬芯科技",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 28,
+        "risk_codes": [
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 75.63473861870357
+      },
+      {
+        "code": "002372",
+        "components": {
+          "momentum": 70.07849535684136,
+          "risk": 81.16289269569766,
+          "structure": 85.0,
+          "trend": 92.14577304671344,
+          "volume": 30.549911490297195
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
           "trailing_volume_observed",
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges",
           "confirmed_fractal_structure",
           "confirmed_stroke_structure",
+          "confirmed_central_structure"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "伟星新材",
+        "profile": "balanced",
+        "provider_name": "sina",
+        "rank": 29,
+        "risk_codes": [],
+        "score": 75.41635161328153
+      },
+      {
+        "code": "600256",
+        "components": {
+          "momentum": 45.0,
+          "risk": 58.222932975327865,
+          "structure": 100.0,
+          "trend": 99.79005037936999,
+          "volume": 51.37910929734532
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "momentum_capped_for_overheating",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "confirmed_fractal_structure",
+          "confirmed_stroke_structure",
           "confirmed_central_structure",
           "confirmed_central_breakout_observation"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "伊利股份",
+        "latest_trade_date": "2026-12-24",
+        "name": "广汇能源",
         "profile": "balanced",
         "provider_name": "sina",
         "rank": 30,
-        "risk_codes": [],
-        "score": 74.02363949969575
+        "risk_codes": [
+          "overheated_short_term_momentum"
+        ],
+        "score": 75.37732145471197
       }
     ],
     "trend": [
       {
-        "code": "002956",
+        "code": "601900",
         "components": {
-          "momentum": 87.93043043043042,
-          "risk": 84.84722415622113,
+          "momentum": 86.83214618979753,
+          "risk": 97.80421623878104,
           "structure": 100.0,
           "trend": 100.0,
-          "volume": 34.62279228813047
+          "volume": 35.67360365763443
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1350,85 +1342,22 @@
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "西麦食品",
+        "latest_trade_date": "2026-12-24",
+        "name": "南方传媒",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 1,
         "risk_codes": [],
-        "score": 85.05727038797082
-      },
-      {
-        "code": "603713",
-        "components": {
-          "momentum": 79.12792321977354,
-          "risk": 79.16633813731656,
-          "structure": 100.0,
-          "trend": 89.7583840025725,
-          "volume": 82.80752903123026
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "密尔克卫",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 2,
-        "risk_codes": [],
-        "score": 84.46741293550588
-      },
-      {
-        "code": "601900",
-        "components": {
-          "momentum": 80.95107428967883,
-          "risk": 97.80421623878104,
-          "structure": 100.0,
-          "trend": 100.0,
-          "volume": 32.04553528812689
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "南方传媒",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 3,
-        "risk_codes": [],
-        "score": 83.87257420400078
+        "score": 86.18110602946253
       },
       {
         "code": "002520",
         "components": {
-          "momentum": 84.35910832462557,
-          "risk": 50.33189268039219,
+          "momentum": 90.07555555555555,
+          "risk": 49.6759143988299,
           "structure": 100.0,
-          "trend": 99.44045181191373,
-          "volume": 53.45702093138151
+          "trend": 99.89993862256085,
+          "volume": 60.70599873669117
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1443,25 +1372,56 @@
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "日发精机",
         "profile": "trend",
         "provider_name": "sina",
-        "rank": 4,
+        "rank": 2,
         "risk_codes": [
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 83.1076782204953
+        "score": 86.05113029720572
       },
       {
-        "code": "002351",
+        "code": "300124",
         "components": {
-          "momentum": 67.35842256951877,
-          "risk": 88.52239509307483,
-          "structure": 85.0,
-          "trend": 97.093219490568,
-          "volume": 59.633557228094105
+          "momentum": 84.26582385701883,
+          "risk": 91.9186977976097,
+          "structure": 100.0,
+          "trend": 84.65726947150665,
+          "volume": 89.42192645320506
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "汇川技术",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 3,
+        "risk_codes": [],
+        "score": 85.98067716702538
+      },
+      {
+        "code": "600415",
+        "components": {
+          "momentum": 81.93428733479837,
+          "risk": 100.0,
+          "structure": 100.0,
+          "trend": 94.14705618840053,
+          "volume": 35.58112842469726
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1477,22 +1437,53 @@
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
+        "name": "小商品城",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 4,
+        "risk_codes": [],
+        "score": 82.28363074892434
+      },
+      {
+        "code": "002351",
+        "components": {
+          "momentum": 70.835449217876,
+          "risk": 88.850788273785,
+          "structure": 85.0,
+          "trend": 97.72099526336821,
+          "volume": 42.04282420404259
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
+        ],
+        "latest_trade_date": "2026-12-24",
         "name": "漫步者",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 5,
         "risk_codes": [],
-        "score": 81.69674863513283
+        "score": 80.41658509186338
       },
       {
-        "code": "601225",
+        "code": "603713",
         "components": {
-          "momentum": 68.81531562504284,
-          "risk": 99.74598347347334,
-          "structure": 100.0,
-          "trend": 94.01189895145971,
-          "volume": 53.73872067067028
+          "momentum": 78.03349926889777,
+          "risk": 79.00158354354454,
+          "structure": 85.0,
+          "trend": 91.86302602179995,
+          "volume": 51.323766926723884
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1508,22 +1499,22 @@
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "陕西煤业",
+        "latest_trade_date": "2026-12-24",
+        "name": "密尔克卫",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 6,
         "risk_codes": [],
-        "score": 80.9853556636176
+        "score": 80.34713488384234
       },
       {
-        "code": "600415",
+        "code": "600066",
         "components": {
-          "momentum": 67.71208002380143,
-          "risk": 99.31379955185982,
+          "momentum": 72.01771161535419,
+          "risk": 99.63015793194195,
           "structure": 100.0,
-          "trend": 89.78888521873925,
-          "volume": 67.90178862767812
+          "trend": 91.33992182081838,
+          "volume": 44.28848024292836
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1536,55 +1527,25 @@
           "positive_60_day_momentum",
           "positive_macd_histogram",
           "trailing_volume_observed",
-          "volume_above_20_day_average",
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "小商品城",
+        "latest_trade_date": "2026-12-24",
+        "name": "宇通客车",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 7,
         "risk_codes": [],
-        "score": 80.83527060491079
+        "score": 79.31456613360797
       },
       {
-        "code": "600809",
+        "code": "603893",
         "components": {
-          "momentum": 77.92460169859277,
-          "risk": 85.32205744225625,
-          "structure": 100.0,
-          "trend": 90.25,
-          "volume": 51.27561100607916
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "山西汾酒",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 8,
-        "risk_codes": [],
-        "score": 80.21342790471533
-      },
-      {
-        "code": "688049",
-        "components": {
-          "momentum": 77.96526851440146,
-          "risk": 41.639552781358915,
-          "structure": 100.0,
-          "trend": 98.42174975293726,
-          "volume": 49.64408762777414
+          "momentum": 77.62210463905456,
+          "risk": 44.091912044434295,
+          "structure": 85.0,
+          "trend": 98.58393740213805,
+          "volume": 47.82117228550881
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1599,8 +1560,40 @@
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "炬芯科技",
+        "latest_trade_date": "2026-12-24",
+        "name": "瑞芯微",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 8,
+        "risk_codes": [
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 79.23177026994824
+      },
+      {
+        "code": "300969",
+        "components": {
+          "momentum": 73.71457785568215,
+          "risk": 41.93156732891831,
+          "structure": 85.0,
+          "trend": 88.91856445257193,
+          "volume": 84.36266832685763
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "恒帅股份",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 9,
@@ -1608,16 +1601,16 @@
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 79.28993636544422
+        "score": 78.97528434228249
       },
       {
-        "code": "603893",
+        "code": "688049",
         "components": {
-          "momentum": 76.72380369350066,
-          "risk": 42.24354662720654,
+          "momentum": 76.18508879732043,
+          "risk": 42.114968221968255,
           "structure": 85.0,
-          "trend": 100.0,
-          "volume": 36.06543896970892
+          "trend": 96.71711164431514,
+          "volume": 53.76894755099798
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1632,8 +1625,8 @@
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "瑞芯微",
+        "latest_trade_date": "2026-12-24",
+        "name": "炬芯科技",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 10,
@@ -1641,16 +1634,16 @@
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 77.65131161622719
+        "score": 78.65506583398447
       },
       {
-        "code": "002439",
+        "code": "300815",
         "components": {
-          "momentum": 74.84267453294002,
-          "risk": 49.67271364772613,
-          "structure": 85.0,
-          "trend": 94.73211757209609,
-          "volume": 47.235906146202055
+          "momentum": 78.73373373373374,
+          "risk": 65.3873735298572,
+          "structure": 100.0,
+          "trend": 92.77636162800574,
+          "volume": 44.29079097878697
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1665,25 +1658,24 @@
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "启明星辰",
+        "latest_trade_date": "2026-12-24",
+        "name": "玉禾田",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 11,
         "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
+          "high_realized_volatility"
         ],
-        "score": 77.13491255402816
+        "score": 78.55183885252647
       },
       {
         "code": "002027",
         "components": {
-          "momentum": 66.10129960611347,
+          "momentum": 68.86368845951714,
           "risk": 100.0,
           "structure": 100.0,
-          "trend": 91.95864902359551,
-          "volume": 36.8600917094811
+          "trend": 94.14283387968467,
+          "volume": 36.214681591040204
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1699,147 +1691,79 @@
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "分众传媒",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 12,
         "risk_codes": [],
-        "score": 76.7407956988742
+        "score": 78.45558402236928
       },
       {
-        "code": "600066",
+        "code": "002050",
         "components": {
-          "momentum": 67.15818977412641,
-          "risk": 99.48538888811952,
-          "structure": 100.0,
-          "trend": 90.0800054632754,
-          "volume": 37.19304361924257
+          "momentum": 73.14639283833597,
+          "risk": 67.28928309790138,
+          "structure": 85.0,
+          "trend": 75.3644045088119,
+          "volume": 95.66477824154818
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
-          "ma60_above_ma120",
           "macd_line_above_signal",
           "ma20_slope_positive",
-          "ma60_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
           "positive_macd_histogram",
           "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "宇通客车",
+        "latest_trade_date": "2026-12-24",
+        "name": "三花智控",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 13,
-        "risk_codes": [],
-        "score": 76.21095482241019
-      },
-      {
-        "code": "002248",
-        "components": {
-          "momentum": 75.20833333333334,
-          "risk": 47.1977638015374,
-          "structure": 100.0,
-          "trend": 81.41071428571433,
-          "volume": 73.04484585702315
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "华东数控",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 14,
         "risk_codes": [
           "high_realized_volatility"
         ],
-        "score": 74.87382468727867
+        "score": 76.93654492648851
       },
       {
-        "code": "300124",
+        "code": "600809",
         "components": {
-          "momentum": 70.65362788280345,
-          "risk": 93.22880201228415,
+          "momentum": 76.88009336346494,
+          "risk": 85.37964049184676,
           "structure": 100.0,
-          "trend": 83.94718525195042,
-          "volume": 43.72749242250826
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "汇川技术",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 15,
-        "risk_codes": [],
-        "score": 74.85432579282337
-      },
-      {
-        "code": "600256",
-        "components": {
-          "momentum": 45.0,
-          "risk": 55.60381836772132,
-          "structure": 100.0,
-          "trend": 98.75137564196636,
-          "volume": 69.96344186591966
+          "trend": 90.25,
+          "volume": 30.0
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
           "ma60_above_ma120",
-          "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "momentum_capped_for_overheating",
           "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change"
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "广汇能源",
+        "latest_trade_date": "2026-12-24",
+        "name": "山西汾酒",
         "profile": "trend",
         "provider_name": "sina",
-        "rank": 16,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "price_extended_above_ma20"
-        ],
-        "score": 73.99301715554495
+        "rank": 14,
+        "risk_codes": [],
+        "score": 76.71449205822415
       },
       {
-        "code": "002045",
+        "code": "002139",
         "components": {
           "momentum": 45.0,
-          "risk": 3.388669988100336,
+          "risk": 30.548794450192446,
           "structure": 100.0,
           "trend": 100.0,
           "volume": 100.0
@@ -1859,27 +1783,87 @@
           "volume_above_20_day_average",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "国光电器",
+        "latest_trade_date": "2026-12-24",
+        "name": "拓邦股份",
         "profile": "trend",
         "provider_name": "sina",
-        "rank": 17,
+        "rank": 15,
         "risk_codes": [
           "overheated_short_term_momentum",
           "high_realized_volatility",
-          "deep_trailing_drawdown",
           "price_extended_above_ma20"
         ],
-        "score": 73.83886699881003
+        "score": 76.55487944501924
       },
       {
-        "code": "002582",
+        "code": "601360",
         "components": {
-          "momentum": 64.659499120634,
-          "risk": 86.19161515173883,
+          "momentum": 73.1223083548665,
+          "risk": 56.04118799191269,
           "structure": 100.0,
-          "trend": 74.81185974573687,
-          "volume": 80.0767627722726
+          "trend": 75.46967074545165,
+          "volume": 100.0
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "三六零",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 16,
+        "risk_codes": [
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 76.50216314110446
+      },
+      {
+        "code": "002956",
+        "components": {
+          "momentum": 66.68710306231526,
+          "risk": 84.93004445039604,
+          "structure": 100.0,
+          "trend": 89.66382157385938,
+          "volume": 44.20200724421065
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "西麦食品",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 17,
+        "risk_codes": [],
+        "score": 75.4781561586025
+      },
+      {
+        "code": "300024",
+        "components": {
+          "momentum": 65.11001887159291,
+          "risk": 83.41980584233207,
+          "structure": 85.0,
+          "trend": 76.72941394407702,
+          "volume": 85.68129270702325
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1895,22 +1879,22 @@
           "volume_with_positive_price_change",
           "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "好想你",
+        "latest_trade_date": "2026-12-24",
+        "name": "机器人",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 18,
         "risk_codes": [],
-        "score": 73.69386255278656
+        "score": 75.25541642659923
       },
       {
-        "code": "300815",
+        "code": "002372",
         "components": {
-          "momentum": 66.92785874873641,
-          "risk": 65.18653411735913,
-          "structure": 100.0,
-          "trend": 94.15369673117684,
-          "volume": 30.0
+          "momentum": 70.07849535684136,
+          "risk": 81.16289269569766,
+          "structure": 85.0,
+          "trend": 92.14577304671344,
+          "volume": 30.549911490297195
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -1923,41 +1907,39 @@
           "positive_60_day_momentum",
           "positive_macd_histogram",
           "trailing_volume_observed",
-          "volume_with_positive_price_change"
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "玉禾田",
+        "latest_trade_date": "2026-12-24",
+        "name": "伟星新材",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 19,
-        "risk_codes": [
-          "high_realized_volatility"
-        ],
-        "score": 73.46617456538641
+        "risk_codes": [],
+        "score": 75.1879224711878
       },
       {
-        "code": "002048",
+        "code": "300007",
         "components": {
-          "momentum": 77.8511530398323,
-          "risk": 46.19481908252101,
-          "structure": 100.0,
-          "trend": 84.9209879017565,
-          "volume": 39.85589110723581
+          "momentum": 70.74919382794785,
+          "risk": 32.775079034621015,
+          "structure": 85.0,
+          "trend": 90.25,
+          "volume": 65.00607609878674
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
-          "macd_line_above_signal",
+          "ma60_above_ma120",
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
           "positive_60_day_momentum",
-          "positive_macd_histogram",
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "宁波华翔",
+        "latest_trade_date": "2026-12-24",
+        "name": "汉威科技",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 20,
@@ -1965,144 +1947,16 @@
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 72.1676560420776
-      },
-      {
-        "code": "002139",
-        "components": {
-          "momentum": 45.0,
-          "risk": 32.28493794901662,
-          "structure": 100.0,
-          "trend": 89.49308247996251,
-          "volume": 100.0
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "momentum_capped_for_overheating",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "拓邦股份",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 21,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "high_realized_volatility",
-          "price_extended_above_ma20"
-        ],
-        "score": 72.0003809108848
-      },
-      {
-        "code": "002415",
-        "components": {
-          "momentum": 60.44424686305715,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 75.77835433112958,
-          "volume": 63.68867758618302
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "海康威视",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 22,
-        "risk_codes": [],
-        "score": 71.7868351458529
-      },
-      {
-        "code": "600519",
-        "components": {
-          "momentum": 51.50612568798776,
-          "risk": 100.0,
-          "structure": 100.0,
-          "trend": 86.00243832414183,
-          "volume": 47.07904339473623
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "ma60_above_ma120",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change",
-          "risk_measures_within_moderate_ranges"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "贵州茅台",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 23,
-        "risk_codes": [],
-        "score": 71.21479146147058
-      },
-      {
-        "code": "000837",
-        "components": {
-          "momentum": 45.0,
-          "risk": 34.67440484202771,
-          "structure": 100.0,
-          "trend": 86.963217929965,
-          "volume": 100.0
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "momentum_capped_for_overheating",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "秦川机床",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 24,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "high_realized_volatility"
-        ],
-        "score": 71.10088855268702
+        "score": 74.86567746666447
       },
       {
         "code": "300793",
         "components": {
-          "momentum": 56.0576127780499,
-          "risk": 64.18128276039222,
+          "momentum": 70.37588001224363,
+          "risk": 65.97804104241922,
           "structure": 100.0,
-          "trend": 91.54919800417196,
-          "volume": 44.227104841927925
+          "trend": 90.29720033764787,
+          "volume": 42.76463255729242
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -2112,61 +1966,159 @@
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
+          "positive_60_day_momentum",
           "positive_macd_histogram",
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
+        "latest_trade_date": "2026-12-24",
         "name": "佳禾智能",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 21,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 74.75900314345041
+      },
+      {
+        "code": "002045",
+        "components": {
+          "momentum": 45.0,
+          "risk": 12.169149868536358,
+          "structure": 85.0,
+          "trend": 100.0,
+          "volume": 100.0
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "momentum_capped_for_overheating",
+          "trailing_volume_observed",
+          "volume_above_20_day_average",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "国光电器",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 22,
+        "risk_codes": [
+          "overheated_short_term_momentum",
+          "high_realized_volatility",
+          "deep_trailing_drawdown"
+        ],
+        "score": 74.71691498685364
+      },
+      {
+        "code": "002892",
+        "components": {
+          "momentum": 76.09019563601785,
+          "risk": 63.660612733144696,
+          "structure": 100.0,
+          "trend": 80.7265778340987,
+          "volume": 58.91708298397445
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "科力尔",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 23,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 74.3576424370604
+      },
+      {
+        "code": "603215",
+        "components": {
+          "momentum": 71.98326470966472,
+          "risk": 70.28541856607961,
+          "structure": 85.0,
+          "trend": 89.83687585979928,
+          "volume": 30.46398377449633
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "比依股份",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 24,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 73.6197129725915
+      },
+      {
+        "code": "002248",
+        "components": {
+          "momentum": 77.34334963894713,
+          "risk": 47.87623066104078,
+          "structure": 100.0,
+          "trend": 81.99332344213636,
+          "volume": 57.80799030521132
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "华东数控",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 25,
         "risk_codes": [
           "high_realized_volatility"
         ],
-        "score": 71.06661693762076
+        "score": 73.55882205253128
       },
       {
-        "code": "603200",
+        "code": "002415",
         "components": {
-          "momentum": 83.01792660240147,
-          "risk": 35.84898072183519,
-          "structure": 85.0,
-          "trend": 71.07309030056427,
-          "volume": 70.165477794759
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma60_above_ma120",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_above_20_day_average",
-          "volume_with_positive_price_change"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "上海洗霸",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 26,
-        "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
-        ],
-        "score": 70.99798835737174
-      },
-      {
-        "code": "301363",
-        "components": {
-          "momentum": 70.5735492577598,
-          "risk": 58.249924754977656,
+          "momentum": 68.8824265518615,
+          "risk": 100.0,
           "structure": 100.0,
-          "trend": 82.81479531515556,
-          "volume": 40.68598887899959
+          "trend": 78.83516373978877,
+          "volume": 45.49948960330967
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -2175,60 +2127,121 @@
           "ma20_slope_positive",
           "ma60_slope_positive",
           "positive_20_day_momentum",
+          "positive_60_day_momentum",
           "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "海康威视",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 26,
+        "risk_codes": [],
+        "score": 72.96547508895985
+      },
+      {
+        "code": "600256",
+        "components": {
+          "momentum": 45.0,
+          "risk": 58.222932975327865,
+          "structure": 100.0,
+          "trend": 99.79005037936999,
+          "volume": 51.37910929734532
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "ma60_above_ma120",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "ma60_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "momentum_capped_for_overheating",
           "trailing_volume_observed",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "美好医疗",
+        "latest_trade_date": "2026-12-24",
+        "name": "广汇能源",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 27,
         "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
+          "overheated_short_term_momentum"
         ],
-        "score": 70.36661347649564
+        "score": 71.93468236285108
       },
       {
-        "code": "000678",
+        "code": "002582",
         "components": {
-          "momentum": 58.47194388777554,
-          "risk": 32.49468246733515,
+          "momentum": 63.675803403002064,
+          "risk": 86.0608102785083,
           "structure": 100.0,
-          "trend": 93.57805701493065,
-          "volume": 48.628039254353794
+          "trend": 79.33698437881375,
+          "volume": 53.452179109065206
         },
         "evidence_codes": [
           "close_above_ma20",
           "ma20_above_ma60",
-          "ma60_above_ma120",
           "macd_line_above_signal",
           "ma20_slope_positive",
           "ma60_slope_positive",
+          "positive_20_day_momentum",
           "positive_60_day_momentum",
           "positive_macd_histogram",
-          "trailing_volume_observed"
+          "trailing_volume_observed",
+          "volume_with_positive_price_change",
+          "risk_measures_within_moderate_ranges"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "襄阳轴承",
+        "latest_trade_date": "2026-12-24",
+        "name": "好想你",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 28,
-        "risk_codes": [
-          "high_realized_volatility",
-          "deep_trailing_drawdown"
-        ],
-        "score": 70.19538295793804
+        "risk_codes": [],
+        "score": 71.42829188557742
       },
       {
-        "code": "688489",
+        "code": "600895",
+        "components": {
+          "momentum": 74.97366484644282,
+          "risk": 47.51924215512137,
+          "structure": 100.0,
+          "trend": 76.43363872375656,
+          "volume": 57.34581329216527
+        },
+        "evidence_codes": [
+          "close_above_ma20",
+          "ma20_above_ma60",
+          "macd_line_above_signal",
+          "ma20_slope_positive",
+          "positive_20_day_momentum",
+          "positive_60_day_momentum",
+          "positive_macd_histogram",
+          "trailing_volume_observed",
+          "volume_with_positive_price_change"
+        ],
+        "latest_trade_date": "2026-12-24",
+        "name": "张江高科",
+        "profile": "trend",
+        "provider_name": "sina",
+        "rank": 29,
+        "risk_codes": [
+          "high_realized_volatility"
+        ],
+        "score": 70.24103308896022
+      },
+      {
+        "code": "002439",
         "components": {
           "momentum": 45.0,
-          "risk": 0.0,
-          "structure": 100.0,
-          "trend": 100.0,
-          "volume": 75.5885855579223
+          "risk": 29.94521304563291,
+          "structure": 85.0,
+          "trend": 94.35565803883718,
+          "volume": 71.43524560196809
         },
         "evidence_codes": [
           "close_above_ma20",
@@ -2245,50 +2258,17 @@
           "volume_above_20_day_average",
           "volume_with_positive_price_change"
         ],
-        "latest_trade_date": "2026-12-23",
-        "name": "三未信安",
-        "profile": "trend",
-        "provider_name": "sina",
-        "rank": 29,
-        "risk_codes": [
-          "overheated_short_term_momentum",
-          "high_realized_volatility",
-          "deep_trailing_drawdown",
-          "price_extended_above_ma20"
-        ],
-        "score": 69.83828783368834
-      },
-      {
-        "code": "688017",
-        "components": {
-          "momentum": 74.10498848161095,
-          "risk": 40.127612761276126,
-          "structure": 85.0,
-          "trend": 79.36724522636895,
-          "volume": 52.41452063572815
-        },
-        "evidence_codes": [
-          "close_above_ma20",
-          "ma20_above_ma60",
-          "macd_line_above_signal",
-          "ma20_slope_positive",
-          "ma60_slope_positive",
-          "positive_20_day_momentum",
-          "positive_60_day_momentum",
-          "positive_macd_histogram",
-          "trailing_volume_observed",
-          "volume_with_positive_price_change"
-        ],
-        "latest_trade_date": "2026-12-23",
-        "name": "绿的谐波",
+        "latest_trade_date": "2026-12-24",
+        "name": "启明星辰",
         "profile": "trend",
         "provider_name": "sina",
         "rank": 30,
         "risk_codes": [
+          "overheated_short_term_momentum",
           "high_realized_volatility",
           "deep_trailing_drawdown"
         ],
-        "score": 69.82169626783615
+        "score": 69.66985426233524
       }
     ]
   },
@@ -2307,7 +2287,7 @@
     {
       "code": "000002",
       "name": "万 科Ａ",
-      "provider_name": "akshare",
+      "provider_name": "sina",
       "provider_names": [],
       "reason_codes": [],
       "status": "valid"
@@ -2315,7 +2295,7 @@
     {
       "code": "000027",
       "name": "深圳能源",
-      "provider_name": "akshare",
+      "provider_name": "sina",
       "provider_names": [],
       "reason_codes": [],
       "status": "valid"
@@ -2331,7 +2311,7 @@
     {
       "code": "000063",
       "name": "中兴通讯",
-      "provider_name": "akshare",
+      "provider_name": "sina",
       "provider_names": [],
       "reason_codes": [],
       "status": "valid"
@@ -2421,10 +2401,12 @@
     {
       "code": "000516",
       "name": "国际医学",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "000519",
@@ -2479,10 +2461,12 @@
     {
       "code": "000600",
       "name": "建投能源",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "000617",
@@ -2543,12 +2527,10 @@
     {
       "code": "000791",
       "name": "甘肃能源",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "000799",
@@ -2571,12 +2553,10 @@
     {
       "code": "000813",
       "name": "德展健康",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "000823",
@@ -3023,10 +3003,12 @@
     {
       "code": "002254",
       "name": "泰和新材",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "002261",
@@ -3127,12 +3109,10 @@
     {
       "code": "002372",
       "name": "伟星新材",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "002383",
@@ -3293,12 +3273,10 @@
     {
       "code": "002543",
       "name": "万和电气",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "002549",
@@ -3549,10 +3527,12 @@
     {
       "code": "002962",
       "name": "五方光电",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "002987",
@@ -3583,10 +3563,12 @@
     {
       "code": "003035",
       "name": "南网能源",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "300003",
@@ -3858,7 +3840,8 @@
       "provider_name": null,
       "provider_names": [],
       "reason_codes": [
-        "special_treatment_name"
+        "special_treatment_name",
+        "insufficient_latest_amount"
       ],
       "status": "universe_excluded"
     },
@@ -3899,10 +3882,12 @@
     {
       "code": "300411",
       "name": "金盾股份",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "300429",
@@ -4040,12 +4025,10 @@
     {
       "code": "300512",
       "name": "中亚股份",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "300533",
@@ -4074,10 +4057,12 @@
     {
       "code": "300552",
       "name": "万集科技",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "300566",
@@ -4098,10 +4083,12 @@
     {
       "code": "300590",
       "name": "移为通信",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "300592",
@@ -4540,10 +4527,12 @@
     {
       "code": "301159",
       "name": "三维天地",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "301168",
@@ -4600,12 +4589,10 @@
     {
       "code": "301330",
       "name": "熵基科技",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "301363",
@@ -4702,10 +4689,12 @@
     {
       "code": "600072",
       "name": "中船科技",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "600100",
@@ -4776,10 +4765,12 @@
     {
       "code": "600130",
       "name": "波导股份",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "600132",
@@ -4874,10 +4865,12 @@
     {
       "code": "600328",
       "name": "中盐化工",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "600329",
@@ -5032,12 +5025,10 @@
     {
       "code": "600533",
       "name": "栖霞建设",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "600535",
@@ -5100,10 +5091,12 @@
     {
       "code": "600609",
       "name": "金杯汽车",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "600611",
@@ -5116,10 +5109,12 @@
     {
       "code": "600640",
       "name": "国脉文化",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "600674",
@@ -5390,10 +5385,12 @@
     {
       "code": "601015",
       "name": "陕西黑猫",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "601077",
@@ -5600,10 +5597,12 @@
     {
       "code": "601865",
       "name": "福莱特",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "601868",
@@ -5693,12 +5692,10 @@
     {
       "code": "603050",
       "name": "科林电气",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "603083",
@@ -5851,10 +5848,12 @@
     {
       "code": "603336",
       "name": "宏辉果蔬",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "603345",
@@ -5975,10 +5974,12 @@
     {
       "code": "603716",
       "name": "塞力医疗",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "603799",
@@ -6045,18 +6046,22 @@
     {
       "code": "603977",
       "name": "国泰集团",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "603985",
       "name": "恒润股份",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "603986",
@@ -6127,12 +6132,10 @@
     {
       "code": "605333",
       "name": "沪光股份",
-      "provider_name": null,
+      "provider_name": "sina",
       "provider_names": [],
-      "reason_codes": [
-        "insufficient_latest_amount"
-      ],
-      "status": "universe_excluded"
+      "reason_codes": [],
+      "status": "valid"
     },
     {
       "code": "605399",
@@ -6243,10 +6246,12 @@
     {
       "code": "688084",
       "name": "晶品特装",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "688102",
@@ -6399,10 +6404,12 @@
     {
       "code": "688425",
       "name": "铁建重工",
-      "provider_name": "sina",
+      "provider_name": null,
       "provider_names": [],
-      "reason_codes": [],
-      "status": "valid"
+      "reason_codes": [
+        "insufficient_latest_amount"
+      ],
+      "status": "universe_excluded"
     },
     {
       "code": "688484",
@@ -6564,5 +6571,5 @@
     }
   ],
   "universe_count": 513,
-  "valid_count": 433
+  "valid_count": 420
 }
