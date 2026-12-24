@@ -7,7 +7,6 @@ import os
 import sys
 from datetime import date, datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from pydantic import ValidationError
 
@@ -28,6 +27,11 @@ from stock_daily_report.market_scan.resume import CheckpointError
 from stock_daily_report.market_scan.runner import (
     market_scan_config_hash,
     run_market_scan,
+)
+from stock_daily_report.market_scan.session import (
+    SHANGHAI,
+    close_session_issue,
+    scan_session_issue,
 )
 from stock_daily_report.models import MarketStateSettings
 from stock_daily_report.notify import NotificationDeliveryError, NotificationService
@@ -316,6 +320,7 @@ def main(argv: list[str] | None = None) -> int:
                         f"Asia/Shanghai date {current_date.isoformat()}; "
                         f"requested {args.date.isoformat()}."
                     )
+                _require_live_close(args.date)
                 from stock_daily_report.market_scan.resumable import (
                     run_resumable_scan,
                 )
@@ -349,6 +354,7 @@ def main(argv: list[str] | None = None) -> int:
                         f"Asia/Shanghai date {current_date.isoformat()}; "
                         f"requested {args.date.isoformat()}."
                     )
+                _require_live_close(args.date)
                 history_service = build_market_data_service(
                     data_settings,
                     output_root=args.output_root,
@@ -392,7 +398,16 @@ def _project_root() -> Path:
 
 
 def _current_market_date() -> date:
-    return datetime.now(ZoneInfo("Asia/Shanghai")).date()
+    return _market_now().astimezone(SHANGHAI).date()
+
+
+def _market_now() -> datetime:
+    return datetime.now(SHANGHAI)
+
+
+def _require_live_close(report_date: date) -> None:
+    if issue := close_session_issue(report_date, _market_now()):
+        raise _MarketScanCliError(issue)
 
 
 def _scan_artifact_path(
@@ -435,6 +450,10 @@ def _existing_scan_artifact(
             "The previous artifact remains until replacement succeeds.",
             file=sys.stderr,
         )
+    if issue := scan_session_issue(artifact):
+        if not rebuild_configuration:
+            raise MarketScanArtifactError(f"Existing market scan is not a close scan: {issue}")
+        print(f"Existing market scan needs rebuilding: {issue}", file=sys.stderr)
     return path
 
 

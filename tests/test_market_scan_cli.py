@@ -29,6 +29,34 @@ from stock_daily_report.providers.universe import AkShareUniverseProvider
 REPORT_DATE = date(2026, 9, 11)
 
 
+@pytest.fixture(autouse=True)
+def _fixed_scan_clock(monkeypatch):
+    monkeypatch.setattr(
+        cli_module, "_market_now", lambda: datetime(2026, 9, 11, 8, tzinfo=UTC),
+        raising=False,
+    )
+
+
+@pytest.mark.parametrize(("day", "hour", "reason"), [
+    (date(2026, 9, 11), 6, "after 15:00"),
+    (date(2026, 9, 25), 8, "not an A-share trading session"),
+    (date(2027, 1, 1), 8, "not an A-share trading session"),
+])
+def test_live_scan_refuses_preclose_and_exchange_holiday(
+    monkeypatch, tmp_path, capsys, day, hour, reason,
+):
+    monkeypatch.setattr(cli_module, "_current_market_date", lambda: day)
+    monkeypatch.setattr(cli_module, "_market_now", lambda: datetime(
+        day.year, day.month, day.day, hour, tzinfo=UTC,
+    ))
+    called = []
+    monkeypatch.setattr(cli_module, "run_market_scan", lambda *a, **kw: called.append(kw))
+    result = cli_module.main(["market-scan", "--date", str(day), "--output-root", str(tmp_path)])
+    assert result == 1
+    assert reason in capsys.readouterr().err
+    assert not called
+
+
 def _stub_daily_cli(monkeypatch, *, market_scan_path):
     settings = SimpleNamespace(notifications=SimpleNamespace(enabled_channels=()))
     watchlist = object()
@@ -119,7 +147,7 @@ def _empty_artifact(
     return MarketScanArtifact(
         rule_version="market-scan-v1",
         report_date=report_date,
-        generated_at=datetime(2026, 9, 11, 8, 0, tzinfo=UTC),
+        generated_at=datetime(report_date.year, report_date.month, report_date.day, 8, tzinfo=UTC),
         universe_count=0,
         eligible_count=0,
         valid_count=0,
@@ -701,6 +729,24 @@ def test_market_scan_cli_reuses_valid_backdated_artifact(
 
     assert result == 0
     assert capsys.readouterr().out == f"{artifact_path}\n"
+
+
+def test_market_scan_cli_does_not_reuse_preclose_archive(monkeypatch, tmp_path, capsys):
+    settings = _scan_settings()
+    settings_path = Path(__file__).parents[1] / "config" / "settings.yaml"
+    monkeypatch.setattr(cli_module, "load_market_scan_settings", lambda _path: settings)
+    artifact = _empty_artifact(
+        report_date=REPORT_DATE,
+        config_hash=_scan_config_hash(settings, load_settings(settings_path)),
+    ).model_copy(update={"generated_at": datetime(2026, 9, 11, 6, tzinfo=UTC)})
+    path = write_scan_artifact(tmp_path, artifact)
+    original = path.read_bytes()
+
+    assert cli_module.main([
+        "market-scan", "--date", str(REPORT_DATE), "--output-root", str(tmp_path),
+    ]) == 1
+    assert "not a close scan" in capsys.readouterr().err
+    assert path.read_bytes() == original
 
 
 def test_market_scan_cli_rejects_reuse_after_data_settings_change(

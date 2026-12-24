@@ -905,6 +905,7 @@ def scoring_config_hash(settings: MarketScanSettings) -> str:
     semantic = settings.model_dump(mode="json")
     semantic.pop("max_workers", None)
     semantic.pop("max_candidates", None)
+    semantic["history_freshness"] = "same-session-v1"
     return _hash_json(semantic)
 
 

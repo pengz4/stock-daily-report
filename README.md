@@ -70,11 +70,19 @@ stock-daily-report market-scan \
   --output-root .
 ```
 
-Live universe quotes are current-only, so a new scan must use the current
-Asia/Shanghai date. A backdated request is rejected without writing an
-artifact rather than relabeling current quotes. The workflow may still reuse a
-same-date existing artifact after validating its schema, embedded date, rule
-version, and configuration hash.
+Live universe quotes are current-only. Both scan scopes require the current
+Asia/Shanghai trading date at or after 15:00, and rank only histories ending
+on that date. Backdated requests cannot create an artifact. The exchange
+calendar in `market_scan/session.py` records the published 2026 and 2027
+closures; extend it when the next official schedule is published.
+Existing artifacts are validated before reuse or display. A same-day
+resumable run can replace an invalid closing scan after rebuilding both
+rankings, with the original saved under `scan-archive/`.
+
+The full-market Actions job stops the scanner after 100 minutes to leave time
+within its 120-minute limit to persist the last completed batch. Its summary
+distinguishes usable closing rankings from incomplete or unusable output.
+Same-day resumable runs can pick up the saved checkpoint.
 
 When an Actions run restores `scan.json` from `reports-history`, an artifact
 created with old data or scan settings cannot be reused as current output.

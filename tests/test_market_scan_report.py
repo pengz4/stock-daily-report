@@ -172,6 +172,21 @@ def test_same_date_identical_artifact_is_reused_without_changing_bytes(tmp_path)
     assert load_scan_artifact(path).generated_at == first.generated_at
 
 
+@pytest.mark.parametrize("scope", ["market-scans", "watchlist-scans"])
+def test_close_scan_replaces_and_archives_identical_preclose_artifact(tmp_path, scope):
+    before_close = _artifact(generated_at=datetime(2026, 9, 11, 6, tzinfo=UTC))
+    after_close = _artifact(generated_at=datetime(2026, 9, 11, 8, tzinfo=UTC))
+    path = write_scan_artifact(tmp_path, before_close, directory=scope)
+    original = path.read_bytes()
+
+    write_scan_artifact(tmp_path, after_close, directory=scope, replace_existing=True)
+
+    assert load_scan_artifact(path).generated_at == after_close.generated_at
+    assert [p.read_bytes() for p in (path.parent / "scan-archive").glob("*.json")] == [
+        original,
+    ]
+
+
 def test_same_date_artifact_reuse_ignores_market_state_observation_timestamp(tmp_path):
     first = _artifact(
         generated_at=datetime(2026, 9, 11, 8, 0, tzinfo=UTC),
