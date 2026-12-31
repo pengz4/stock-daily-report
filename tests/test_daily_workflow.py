@@ -52,6 +52,7 @@ def test_daily_workflow_reuses_an_existing_immutable_report():
 
     assert 'report_path="reports/${report_date}/report.json"' in command
     assert 'snapshot_path="snapshots/${report_date}/input.json"' in command
+    assert "needs_closing_refresh" in command
     assert (
         "Report already exists with current scan; reusing immutable artifacts"
         in command

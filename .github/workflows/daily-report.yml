@@ -402,6 +402,21 @@ jobs:
               fi
             fi
           fi
+          if [ -f "$report_path" ] && python - "$report_path" <<'PY'
+          import sys
+          from datetime import UTC, datetime
+          from pathlib import Path
+          from stock_daily_report.report.closing import needs_closing_refresh
+          from stock_daily_report.report.models import ReportDocument
+
+          report = ReportDocument.model_validate_json(Path(sys.argv[1]).read_bytes())
+          sys.exit(0 if needs_closing_refresh(report, datetime.now(UTC)) else 1)
+          PY
+          then
+            echo "Refreshing pre-close or lagging daily inputs"
+            reuse_report=false
+            reuse_snapshot=false
+          fi
           if [ "$reuse_report" != true ]; then
             refresh_args=()
             if [ "$reuse_snapshot" = true ]; then

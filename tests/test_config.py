@@ -6,12 +6,32 @@ from pydantic import ValidationError
 
 from stock_daily_report.config import (
     ConfigurationError,
+    apply_holdings,
     load_backtest_settings,
     load_market_scan_settings,
     load_settings,
     load_watchlist,
 )
-from stock_daily_report.models import MarketStateSettings
+from stock_daily_report.models import MarketStateSettings, Watchlist
+
+
+@pytest.mark.parametrize("quantity", ["true", "-1", "1.5", "'100'"])
+def test_invalid_holding_is_not_treated_as_cash(tmp_path, quantity):
+    path = tmp_path / "holdings.yaml"
+    path.write_text(f"holdings: [{{code: '000001', quantity: {quantity}}}]")
+    with pytest.raises(ConfigurationError, match="row 1"):
+        apply_holdings(path, Watchlist(stocks=[{"code": "000001", "name": "银行"}]))
+
+
+def test_flat_and_duplicate_holdings(tmp_path):
+    path = tmp_path / "holdings.yaml"
+    watchlist = Watchlist(stocks=[{"code": "000001", "name": "银行"}])
+    row = "  - {code: '000001', quantity: 0}\n"
+    path.write_text("holdings:\n" + row)
+    assert apply_holdings(path, watchlist) == (watchlist, frozenset())
+    path.write_text("holdings:\n" + row * 2)
+    with pytest.raises(ConfigurationError, match="Duplicate"):
+        apply_holdings(path, watchlist)
 
 VALID_MARKET_SCAN_YAML = (
     "rule_version: market-scan-v1\n"

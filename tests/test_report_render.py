@@ -535,6 +535,74 @@ def _document(
     return ReportDocument.model_validate(document)
 
 
+def test_closing_plan_is_dated_escaped_and_filters_non_sector_groups():
+    from stock_daily_report.report import closing
+
+    doc = _document()
+    day = doc.metadata.report_date
+    stock = doc.stocks[0].model_copy(
+        update={
+            "metrics": ReportMetrics(close=101, ma20=100, ma60=90),
+            "risks": (),
+            "decision_label": "偏强",
+        }
+    )
+    pool = PoolOverview(
+        quote_date=day,
+        rows=tuple(
+            PoolOverviewRow(
+                code=str(600000 + i),
+                name="样本",
+                priority="extended",
+                group="半导体" if i < 3 else "自选股",
+                latest_price=10,
+                change_pct=change,
+            )
+            for i, change in enumerate([2, 1, -1, 0, 0, 0, 0])
+        ),
+    )
+    doc = doc.model_copy(update={"stocks": (stock,), "pool_overview": pool})
+    plan = closing.build_plan(doc)
+    assert [(s.side, s.low, s.high) for s in plan.signals] == [("buy", 100, 101)]
+    assert [s.name for s in plan.sectors if s.preferred] == ["半导体"]
+    assert len(plan.sectors) == 1
+    saved = doc.model_copy(update={"closing_plan": plan})
+    loaded = ReportDocument.model_validate_json(saved.model_dump_json())
+    for text in (render_html(loaded), render_markdown(loaded)):
+        assert "100.00" in text and "买点观察" in text and "半导体" in text
+        assert "<script>alert" not in text
+    early = doc.metadata.model_copy(
+        update={"generated_at": datetime(2026, 9, 4, 5, tzinfo=UTC)}
+    )
+    paused = closing.build_plan(doc.model_copy(update={"metadata": early}))
+    assert not paused.signals and not paused.sectors
+    assert closing.needs_closing_refresh(
+        doc.model_copy(update={"metadata": early}), doc.metadata.generated_at
+    )
+    assert not closing.needs_closing_refresh(doc, doc.metadata.generated_at)
+    for change in (
+        {"risks": ("stale_data",)},
+        {"latest_trade_date": date(2026, 9, 3)},
+        {"latest_source_timestamp": early.generated_at},
+    ):
+        assert not closing.build_plan(
+            doc.model_copy(update={"stocks": (stock.model_copy(update=change),)})
+        ).signals
+    weak = stock.model_copy(
+        update={
+            "decision_label": "偏弱",
+            "metrics": ReportMetrics(close=90, ma20=95, ma60=99),
+        }
+    )
+    sell = closing.build_plan(doc.model_copy(update={"stocks": (weak,)})).signals[0]
+    assert (sell.side, sell.low, sell.high) == ("sell", 90, 90.9)
+    weak_doc = doc.model_copy(update={"stocks": (weak,)})
+    assert not closing.build_plan(weak_doc, frozenset()).signals
+    assert closing.build_plan(weak_doc, frozenset({weak.code})).signals == (sell,)
+    assert not closing.build_plan(doc, frozenset({stock.code})).signals
+    assert closing.build_plan(doc, frozenset()).signals == plan.signals
+
+
 def test_report_model_loads_legacy_documents_without_market_state_identity():
     document = _document().model_dump(mode="python")
 
@@ -1092,7 +1160,7 @@ def test_missing_market_state_is_explicitly_unavailable_in_markdown_and_html():
 
 
 def test_market_state_layout_uses_a_new_renderer_version():
-    assert report_models.REPORT_RENDER_VERSION == "cn-v4-etf-proxy"
+    assert report_models.REPORT_RENDER_VERSION == "cn-v5-closing"
 
 
 def test_missing_pool_overview_is_explicitly_unavailable_in_html():

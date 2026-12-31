@@ -5,6 +5,58 @@ market data, writes immutable input snapshots, computes deterministic technical
 and simplified Chan-structure observations, and publishes JSON, Markdown, and
 HTML artifacts. It does not place orders or provide investment advice.
 
+## 本地持仓版日报
+
+在 `config/holdings.yaml` 手工维护股数（不连接券商）。示例仅演示格式：
+
+```yaml
+holdings:
+  - {code: "000001", quantity: 100, name: 平安银行}
+  - {code: "600519", quantity: 0}
+```
+
+代码必须为加引号的六位字符串，股数为非负整数，名称选填。清仓填 0 或删除该行；
+全部空仓写 `holdings: []`。重复代码或无效配置会终止生成。收盘后在项目目录执行：
+
+```bash
+PYTHONPATH=src python3 -m stock_daily_report.cli daily \
+  --date "$(TZ=Asia/Shanghai date +%F)" --holdings config/holdings.yaml
+```
+
+命令打印 HTML 路径。持仓自动纳入深度分析，包括自选池外股票；不会修改自选配置。
+只对持仓提示卖点，只对未持仓提示买点。未传 `--holdings` 时不读取清单、不按持仓过滤。
+私有输出在 `.private/`，包含持仓代码但不保存数量，不发通知，不发布到 Pages。
+请勿分享该目录。回测使用 `.private/reports`，复盘输出也请保存在 `.private/` 下。
+清单是当前状态，勿用今天的持仓覆盖历史日报。
+
+## 收盘计划与复盘（next-open-v1）
+
+北京时间报告日 15:30 后，只用当日收盘后取到且通过质量检查的深度分析日线。
+扫描前 20 名之外，需持续观察的持仓请在 `config/watchlist.yaml` 标 `priority: core`。
+没有持仓数据，卖点是已有持仓的复核提示，不是做空或止损指令。
+
+- 偏强、无风险标记且收盘 > MA20 > MA60：买点为 MA20 到 min(收盘, MA20 × 1.01)。
+- 偏弱或风险升高且收盘 < MA20：卖点为收盘到 min(MA20, 收盘 × 1.01)。
+  上下界向区间内取整至分，只判断下个交易日开盘，不用盘中高低价猜成交。
+- 板块使用自选池主题白名单（`report/closing.py` 的 `THEMES`），不是全市场行业。
+  全池和主题行情覆盖均须至少 70%，每组至少 3 只。优先展示上涨占比 ≥60%、
+  涨跌幅中位数在 (0,3%] 且高于全池中位数至少 0.5 个百分点的分组。
+
+`reports/YYYY-MM-DD/report.json` 的 `closing_plan` 随日报存档。复盘只读取
+已保存的提示，不拿新规则重算旧报告。准备完整交易所日历（每行一个 YYYY-MM-DD，
+升序，包含信号日到最后已收盘日，不要用可能缺日的报告目录代替）以及同口径
+`bars/六位代码.csv`（列见 `fixtures/bars/600519.csv`，包括信号日）。
+
+```bash
+PYTHONPATH=src python -m stock_daily_report.backtest.closing reports sessions.txt bars > review.json
+```
+
+按买卖方向分别统计信号数、触发数与可评分样本命中率。T+1 开盘落入区间后，
+T+5 收盘相对该开盘上涨算买点命中、下跌算卖点命中，走平不命中。停牌及一字日、
+区间外、未到期、缺数据、复权基准变化分开列出，不计入命中率；无可评分样本为 null。
+这是重叠信号的方向统计，不代表可成交收益，不计费用、仓位和滑点，不评估板块收益。
+阈值是待验证假设，不是经优化的参数。旧版无信号报告跳过。
+
 ## Local run
 
 ```bash

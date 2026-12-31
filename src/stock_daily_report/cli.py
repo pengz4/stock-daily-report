@@ -70,6 +70,7 @@ def main(argv: list[str] | None = None) -> int:
         default=_project_root() / "config/market_scan.yaml",
     )
     daily.add_argument("--output-root", type=Path, default=Path.cwd())
+    daily.add_argument("--holdings", type=Path, help="private YAML; write under .private without notifications")
     daily.add_argument("--fixture-directory", type=Path)
     daily.add_argument(
         "--skip-notifications",
@@ -186,13 +187,14 @@ def main(argv: list[str] | None = None) -> int:
                 settings,
                 output_root=args.output_root,
                 watchlist=watchlist,
+                holdings_path=args.holdings,
                 provider=provider,
                 report_date=args.date,
                 reuse_existing_snapshot=args.reuse_existing_snapshot,
                 overwrite_snapshot=args.overwrite_snapshot,
                 market_scan_settings=market_scan_settings.market_state,
             )
-            if settings.notifications.enabled_channels and not args.skip_notifications:
+            if args.holdings is None and settings.notifications.enabled_channels and not args.skip_notifications:
                 if args.report_url:
                     report_url = args.report_url
                 else:
@@ -224,6 +226,8 @@ def main(argv: list[str] | None = None) -> int:
             report = ReportDocument.model_validate_json(
                 args.report.read_text(encoding="utf-8")
             )
+            if report.closing_plan and report.closing_plan.held_codes is not None:
+                raise ConfigurationError("Private holdings reports cannot be sent")
             NotificationService(settings.notifications).send_report(
                 report,
                 report_url=args.report_url,

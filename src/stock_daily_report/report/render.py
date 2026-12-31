@@ -7,6 +7,7 @@ from collections.abc import Sequence
 
 from stock_daily_report.etf_tracker import DISCLAIMER, EtfTrackerReport
 from stock_daily_report.market_scan.models import MarketIndexState, MarketState
+from stock_daily_report.report.closing import sections
 from stock_daily_report.report.labels import (
     component_label,
     evidence_label,
@@ -67,6 +68,8 @@ def render_markdown(report: ReportDocument) -> str:
         f"- 分析器版本: {_md(metadata.analyzer_versions.structural)}",
         "",
     ]
+    for heading, rows in sections(report):
+        lines.extend([f"## {heading}", "", *(f"- {_md(row)}" for row in rows), ""])
     lines.extend(_render_market_state_markdown(report.market_state))
     lines.extend(_render_etf_tracker_markdown(report.etf_tracker))
     lines.extend(
@@ -96,7 +99,13 @@ def render_html(report: ReportDocument) -> str:
     metadata = report.metadata
     title = _html(f"A股每日研报 — {metadata.report_date.isoformat()}")
     header = _render_report_header(report, report.market_rankings)
-    market_state = _render_market_state_html(report.market_state)
+    market_state = "".join(
+        f"<section><h2>{heading}</h2><ul>"
+        + "".join(f"<li>{_html(row)}</li>" for row in rows)
+        + "</ul></section>"
+        for heading, rows in sections(report)
+    )
+    market_state += _render_market_state_html(report.market_state)
     market_state += _render_etf_tracker_html(report.etf_tracker)
     market_summary = _render_market_summary_html(report)
     consensus_panel = _render_consensus_panel_html(report.market_rankings)

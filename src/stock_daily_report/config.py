@@ -4,13 +4,15 @@ from pathlib import Path
 from typing import TypeVar
 
 import yaml
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from stock_daily_report.models import (
     BacktestSettings,
     MarketScanSettings,
+    NonEmptyString,
     Settings,
     Watchlist,
+    WatchlistStock,
 )
 
 ConfigModel = TypeVar("ConfigModel", bound=BaseModel)
@@ -60,6 +62,40 @@ def load_watchlist(path: str | Path) -> Watchlist:
     """Load and validate a YAML watchlist from a UTF-8 file."""
 
     return _load_model(path, Watchlist, "watchlist")
+
+
+class _Holding(BaseModel):
+    model_config = ConfigDict(extra="forbid", hide_input_in_errors=True)
+    code: str
+    quantity: int = Field(strict=True, ge=0)
+    name: NonEmptyString | None = None
+
+
+def apply_holdings(
+    path: str | Path, watchlist: Watchlist
+) -> tuple[Watchlist, frozenset[str]]:
+    document = _read_yaml_mapping(path)
+    if set(document) != {"holdings"} or not isinstance(document["holdings"], list):
+        raise ConfigurationError("Expected a holdings list (use holdings: [] for cash)")
+    active = {}
+    seen = set()
+    for index, raw in enumerate(document["holdings"], 1):
+        try:
+            row = _Holding.model_validate(raw)
+            stock = WatchlistStock(code=row.code, name=row.name or row.code)
+        except ValidationError:
+            raise ConfigurationError(
+                f"Invalid holdings row {index}: check code, name and quantity"
+            ) from None
+        if row.code in seen:
+            raise ConfigurationError(f"Duplicate code in holdings row {index}")
+        seen.add(row.code)
+        if row.quantity:
+            active[row.code] = stock
+    stocks = {stock.code: stock for stock in watchlist.stocks}
+    for code, stock in active.items():
+        stocks.setdefault(code, stock)
+    return Watchlist(stocks=list(stocks.values())), frozenset(active)
 
 
 def load_settings(path: str | Path) -> Settings:

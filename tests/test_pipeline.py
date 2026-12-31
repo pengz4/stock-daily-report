@@ -284,6 +284,39 @@ def fixture_settings() -> Settings:
     )
 
 
+def test_private_holdings_promote_and_isolate(tmp_path, fixture_settings):
+    source = tmp_path / "holdings.yaml"
+    source.write_text(
+        "holdings:\n  - {code: '000001', quantity: 1234567}\n"
+        "  - {code: '600519', quantity: 0}\n"
+        "  - {code: '000002', quantity: 100, name: 新持仓}\n"
+    )
+    watchlist = Watchlist(
+        stocks=[
+            {"code": "600519", "name": "自选", "priority": "core"},
+            {"code": "000001", "name": "持仓", "priority": "extended"},
+        ]
+    )
+    provider = RecordingProvider(
+        {c: make_bars(c) for c in ("600519", "000001", "000002")}
+    )
+    outputs = run_daily_report(
+        fixture_settings,
+        output_root=tmp_path,
+        watchlist=watchlist,
+        provider=provider,
+        holdings_path=source,
+        report_date=date(2026, 9, 4),
+        now=lambda: datetime(2026, 9, 4, 9, 30, tzinfo=UTC),
+    )
+    assert set(provider.calls) == {"600519", "000001", "000002"}
+    assert outputs.html_path.is_relative_to(tmp_path / ".private")
+    assert not (tmp_path / "reports").exists()
+    assert "持仓覆盖 2/2" in outputs.html_path.read_text()
+    assert "1234567" not in outputs.json_path.read_text()
+    assert watchlist.stocks[1].priority == "extended"
+
+
 def test_daily_pipeline_writes_json_markdown_and_html(tmp_path, fixture_settings):
     watchlist = Watchlist(
         stocks=[{"code": "600519", "name": "贵州茅台", "group": "consumer"}]

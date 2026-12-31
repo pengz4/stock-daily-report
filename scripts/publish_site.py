@@ -17,6 +17,8 @@ def stage_pages(root: str | Path, output: str | Path) -> None:
     """Copy site and report artifacts, excluding snapshots, cache, and secrets."""
 
     source_root = Path(root).expanduser().resolve()
+    if ".private" in source_root.parts:
+        raise PublishSiteError("Private reports cannot be published")
     output_root = Path(output).expanduser().resolve()
     site_root = source_root / "site"
     reports_root = source_root / "reports"

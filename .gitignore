@@ -13,3 +13,5 @@ site/.publication.lock
 **/.progress.json.*.tmp
 
 .venv/
+.private/
+holdings.yaml

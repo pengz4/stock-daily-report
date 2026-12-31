@@ -19,7 +19,7 @@ from pydantic import ValidationError
 
 from stock_daily_report.chan.common import RULE_VERSION
 from stock_daily_report.chan.simplified import SimplifiedChanAnalyzer
-from stock_daily_report.config import load_settings, load_watchlist
+from stock_daily_report.config import apply_holdings, load_settings, load_watchlist
 from stock_daily_report.decision import decide
 from stock_daily_report.etf_tracker import EtfTrackerReport, build_tracker_report
 from stock_daily_report.indicators.technical import (
@@ -61,6 +61,7 @@ from stock_daily_report.quality.checks import (
     DataQualitySettings,
     validate_bars,
 )
+from stock_daily_report.report.closing import build_plan
 from stock_daily_report.report.models import (
     REPORT_RENDER_VERSION,
     AnalyzerMetadata,
@@ -305,6 +306,7 @@ def run_daily_report(
     *,
     output_root: str | Path,
     watchlist: Watchlist | None = None,
+    holdings_path: str | Path | None = None,
     provider: MarketDataProvider | None = None,
     service: MarketDataService | None = None,
     providers: Mapping[str, MarketDataProvider] | None = None,
@@ -337,14 +339,25 @@ def run_daily_report(
     ):
         raise TypeError("report_date must be a date, not a datetime")
     root = Path(output_root).expanduser().resolve()
-    root.mkdir(parents=True, exist_ok=True)
     watchlist_scan_info = _load_watchlist_scan_ranking(root, active_report_date)
+    held_codes = None
+    if holdings_path is not None:
+        active_watchlist, held_codes = apply_holdings(holdings_path, active_watchlist)
+        root = root / ".private"
+        if root.is_symlink():
+            raise OSError("Private output cannot be a symlink")
+        root.mkdir(mode=0o700, parents=True, exist_ok=True)
+    else:
+        root.mkdir(parents=True, exist_ok=True)
     watchlist_scan_ranking = (
         watchlist_scan_info.ranking if watchlist_scan_info is not None else None
     )
     core_stocks, extended_stocks = _select_deep_stocks(
         active_watchlist, watchlist_scan_ranking
     )
+    if held_codes:
+        core_stocks.extend(s for s in extended_stocks if s.code in held_codes)
+        extended_stocks = [s for s in extended_stocks if s.code not in held_codes]
     failures: list[PipelineFailure] = []
     fetched: dict[str, FetchedBars] = {}
     light_quotes: dict[str, UniverseQuote] = {}
@@ -527,6 +540,7 @@ def run_daily_report(
                         generated_at=generated_at,
                         settings=active_settings,
                         watchlist=active_watchlist,
+                        held_codes=held_codes,
                         fetched=fetched,
                         bars_by_code=bars_by_code,
                         light_quotes=light_quotes,
@@ -1494,6 +1508,7 @@ def _publish_report_transaction(
     generated_at: datetime,
     settings: Settings,
     watchlist: Watchlist,
+    held_codes: frozenset[str] | None,
     fetched: Mapping[str, FetchedBars],
     bars_by_code: Mapping[str, Sequence[DailyBar]],
     light_quotes: Mapping[str, UniverseQuote],
@@ -1547,6 +1562,7 @@ def _publish_report_transaction(
             settings,
             watchlist,
             fetched,
+            held_codes=held_codes,
             snapshot_path=snapshot_target,
             snapshot_hash=snapshot.content_hash,
             report_date=report_date,
@@ -2280,6 +2296,7 @@ def _build_report(
     scan_ranking: Sequence[tuple[str, float]] | None = None,
     watchlist_scan_info: WatchlistScanInfo | None = None,
     etf_tracker: EtfTrackerReport | None = None,
+    held_codes: frozenset[str] | None = None,
 ) -> ReportDocument:
     rule_hash = configuration_hash(resolve_risk_rules(settings))
     stocks: list[StockReport] = []
@@ -2372,7 +2389,7 @@ def _build_report(
         )
     assert latest_source_timestamp is not None
     snapshot_reference = _relative_to_root(snapshot_path)
-    return ReportDocument(
+    report = ReportDocument(
         metadata=ReportMetadata(
             report_date=report_date,
             generated_at=generated_at,
@@ -2402,6 +2419,7 @@ def _build_report(
             watchlist_scan_info=watchlist_scan_info,
         ),
     )
+    return report.model_copy(update={"closing_plan": build_plan(report, held_codes)})
 
 
 def _build_pool_overview(
